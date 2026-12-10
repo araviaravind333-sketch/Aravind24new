@@ -524,7 +524,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-10-30 23:26,INDIA NEWS,"Over 2,200 police officers deploy for Tirupati local body elections.",64,True,text_card,reel_text,18114687035607327,122125336149424069,True,True,27,0,0,0,,32,0
 2026-10-31 09:16,BREAKING NEWS,Wanted gangsters use fake passports to flee police and hide abroad,108,True,text_card,reel_text,17987647596084076,122125393215424069,True,True,150,0,0,0,,177,0
 2026-10-31 10:16,INDIA NEWS,"Over 3,000 Indians remain stranded in Saudi Arabia after flight disruptions.",79,False,full_bleed,,18029881820857821,122125399443424069,True,True,7,0,0,0,0,,0
-2026-10-31 11:09,BREAKING NEWS,PM Modi offers floral tributes to Sardar Patel at Statue of Unity,101,True,full_bleed,reel_overlay,18091567124245554,122125404489424069,True,True,89,2,0,0,,109,2
+2026-10-31 11:09,BREAKING NEWS,PM Modi offers floral tributes to Sardar Patel at Statue of Unity,101,True,full_bleed,reel_overlay,18091567124245554,122125404489424069,True,True,89,1,0,0,,109,1
 2026-10-31 12:06,BREAKING NEWS,"Filmmaker Sanjay Gupta dies at 57; industry mourns Kaante, Shootout at Lokhandwala director",110,True,text_card,reel_text,17875785273650110,122125409487424069,True,True,131,0,0,0,,158,0
 2026-10-31 13:26,BREAKING NEWS,SRK movie King sells overseas rights for record 175 crore,97,True,text_card,reel_text,17912447523517423,122125415583424069,True,True,134,1,0,0,,157,1
 2026-10-31 14:36,INDIA NEWS,Supreme Court will hear media challenge against new privacy law,83,False,full_bleed,,18144756649588754,122125422885424069,True,True,3,0,0,0,0,,0
@@ -728,7 +728,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-11-14 23:26,BREAKING NEWS,Delhi police arrest shooter who also targeted famous Bollywood actor,93.73872549019609,True,text_card,reel_text,18138809842568569,122127861909424069,True,True,132,0,0,0,,170,0
 2026-11-15 00:36,INDIA NEWS,Three children among four killed in massive Arunachal Pradesh fire.,67.46134020618557,True,text_card,reel_text,17893079436653524,122127869619424069,True,True,102,0,0,0,,115,0
 2026-11-15 02:16,INDIA NEWS,Thief steals Rs 50-crore jewellery in Madurai and escapes through lift shaft,74.5025,True,text_card,reel_text,18671651119058079,122127878859424069,True,True,100,0,0,0,,124,0
-2026-11-15 02:26,INDIA NEWS,Elite anti-Maoist commandos in Telangana get advanced new shooting range,61.71386138613862,True,text_card,reel_text,18139973686651758,122127880491424069,True,True,119,0,0,0,,159,0
+2026-11-15 02:26,INDIA NEWS,Elite anti-Maoist commandos in Telangana get advanced new shooting range,61.71386138613862,True,text_card,reel_text,18139973686651758,122127880491424069,True,True,120,0,0,0,,160,0
 2026-11-15 03:06,INDIA NEWS,Magnitude 4.5 earthquake hits Maharashtra's Jalgaon with zero damage reported,79.6935,True,text_card,reel_text,18120225902083076,122127888387424069,True,True,102,0,0,0,,123,0
 2026-11-15 04:16,INDIA NEWS,Goa Chief Minister Pramod Sawant reveals new state development roadmap,83.61683168316831,True,text_card,reel_text,18053913629818405,122127894003424069,True,True,83,0,0,0,,97,0
 2026-11-15 06:46,TAMIL NADU NEWS,Ex-civil servants ask TVK chief Vijay to push Centre-State panel,69.71000000000001,True,text_card,reel_text,18019433987957687,122127905871424069,True,True,111,0,0,0,,138,0
@@ -882,7 +882,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-11-25 19:26,TAMIL NADU NEWS,Supreme Court examines contempt over Madurai temple lamp lighting row,71.9857142857143,True,text_card,reel_text,18397115167226326,122129647659424069,True,True,132,1,0,0,,187,1
 2026-11-26 03:35,TAMIL NADU NEWS,Thirupparankundram row: Deepam lit at usual spot as TVK govt defies SC order,65.14,True,text_card,reel_text,17960568057275097,122129703813424069,True,True,117,0,0,0,,154,0
 2026-11-26 04:45,INDIAN CINEMA,"Andy Taylor, guitarist of new wave icons Duran Duran, dies at 65",67.09895833333333,True,text_card,reel_text,17986579052905454,122129710863424069,True,True,74,3,0,0,,85,3
-2026-11-26 06:16,INDIAN CINEMA,2 Chainz revealed he got injured in a car crash,87.55333333333334,True,text_card,reel_text,18120715877601189,122129720253424069,True,True,58,0,0,0,,64,0
+2026-11-26 06:16,INDIAN CINEMA,2 Chainz revealed he got injured in a car crash,87.55333333333334,True,text_card,reel_text,18120715877601189,122129720253424069,True,True,59,0,0,0,,66,0
 2026-11-26 07:35,TAMIL NADU NEWS,Police recover 31 sacks of cardamom tied to Madurai custodial death,74.99285714285715,True,text_card,reel_text,17920197897265862,122129729175424069,True,True,104,0,0,0,,139,0
 2026-11-26 08:45,BREAKING NEWS,"Akshay Kumar sells producer's tape recorder to recover unpaid Rs 32,000",95.13229166666667,True,text_card,reel_text,17931104541430423,122129736261424069,True,True,276,0,0,0,,363,1
 2026-11-26 10:12,INDIA NEWS,Congress launches nationwide protests over alleged voter roll tampering,67.66172839506173,True,text_card,reel_text,18087926684710112,122129744661424069,True,True,58,1,0,0,,69,1
@@ -897,7 +897,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-11-27 03:45,BREAKING NEWS,Priyanka Chopra pays tribute to martyrs of 26/11 terror attack in Mumbai,99.468,True,text_card,reel_text,18487749775114385,122129881821424069,True,True,145,0,0,0,,182,0
 2026-11-27 04:55,INDIA NEWS,"Couple gets Rs 63,000 after 4-hour train delay causes missed flight",73.46860465116279,True,text_card,reel_text,18114127931526240,122129886993424069,True,True,105,0,0,0,,127,0
 2026-11-27 06:35,INDIA NEWS,Congress to mark Constitution Day with nationwide marches against 'vote theft',67.46860465116279,True,text_card,reel_text,18109919528287473,122129895405424069,True,True,99,1,0,0,,126,1
-2026-11-27 07:45,TAMIL NADU NEWS,"DVAC arrests TN minister's aide in Rs 1,020-crore tender scam",88.29090909090908,True,text_card,reel_text,18232011493338243,122129900973424069,True,True,91,0,0,0,,116,0
+2026-11-27 07:45,TAMIL NADU NEWS,"DVAC arrests TN minister's aide in Rs 1,020-crore tender scam",88.29090909090908,True,text_card,reel_text,18232011493338243,122129900973424069,True,True,91,0,0,0,,117,0
 2026-11-27 08:45,TAMIL NADU NEWS,Madras High Court demands urgent report on lorry driver's death,55.29090909090909,True,text_card,reel_text,18023039552950390,122129905473424069,True,True,83,0,0,0,,104,0
 2026-11-27 10:15,INDIAN CINEMA,Dhanush's Operation Mole sees weekday collection drop after Rs 62 crore,80.37717391304348,True,text_card,reel_text,17968141773234973,122129916273424069,True,True,132,0,0,0,,165,0
 2026-11-27 12:45,BREAKING NEWS,Hrithik Roshan recalls Rajinikanth taking blame for his film mistakes,96.223,True,text_card,reel_text,18113586704612292,122129930043424069,True,True,399,2,0,0,,531,3
@@ -911,23 +911,23 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-11-28 03:56,INDIA NEWS,Shah Rukh Khan sends defamation notice to influencer over viral reel,67.59024390243903,True,text_card,reel_text,18085126790360826,122130059577424069,True,True,1238,6,0,0,,1916,6
 2026-11-28 05:36,INDIAN CINEMA,PVR INOX wins 100 crore bidding war for Golmaal 5 rights,81.468,True,text_card,reel_text,18110573371977399,122130072729424069,True,True,118,0,0,0,,132,0
 2026-11-28 06:36,INDIA NEWS,Parliament reconvenes on November 30 to start major delimitation move,76.72564102564102,True,text_card,reel_text,18111729278260673,122130083955424069,True,True,51,0,0,0,,61,0
-2026-11-28 07:47,INDIA NEWS,Delimitation threat to South brings INDIA bloc leaders together today,71.15131578947368,True,text_card,reel_text,18291473116290252,122130090573424069,True,True,102,0,0,0,,119,0
+2026-11-28 07:47,INDIA NEWS,Delimitation threat to South brings INDIA bloc leaders together today,71.15131578947368,True,text_card,reel_text,18291473116290252,122130090573424069,True,True,102,0,0,0,,120,0
 2026-11-28 08:46,INDIA NEWS,Union cabinet approves delimitation changes with 50% seat increase and 25-year freeze,89.15131578947368,True,text_card,reel_text,18203242162386738,122130098757424069,True,True,105,0,0,0,,132,0
 2026-11-28 10:16,TAMIL NADU NEWS,Private school scam sparks plea for CBI probe in Madras High Court,80.29090909090908,True,text_card,reel_text,18118797044334842,122130108213424069,True,True,53,0,0,0,,68,0
 2026-11-28 12:46,BREAKING NEWS,BJP MP Laxmi Verma suffers injuries in Chhattisgarh car crash,103.38701298701298,True,text_card,reel_text,18009788693791820,122130124401424069,True,True,125,0,0,0,,155,0
-2026-11-28 13:56,INDIA NEWS,UP minister slams Samajwadi Party over lawlessness in election manifesto,84.70705128205128,True,text_card,reel_text,17912996598666174,122130132039424069,True,True,100,0,0,0,,123,0
+2026-11-28 13:56,INDIA NEWS,UP minister slams Samajwadi Party over lawlessness in election manifesto,84.70705128205128,True,text_card,reel_text,17912996598666174,122130132039424069,True,True,101,0,0,0,,123,0
 2026-11-28 14:46,BREAKING NEWS,Ajith Kumar's 'Daredevil' adds Bollywood actor Tej Sapru to cast,96.134,True,text_card,reel_text,18126186028905811,122130137883424069,True,True,440,2,0,0,,550,2
-2026-11-28 16:06,INDIA NEWS,Supreme Court clears nationwide Hockey India elections for December 5,80.39679487179487,True,text_card,reel_text,17912159670669247,122130146793424069,True,True,65,0,0,0,,82,0
-2026-11-28 16:26,INDIA NEWS,Yogi Adityanath boasts zero Gen Z protests across UP's 26 crore population,83.39679487179487,True,text_card,reel_text,18119286287468585,122130149001424069,True,True,94,1,0,0,,112,1
+2026-11-28 16:06,INDIA NEWS,Supreme Court clears nationwide Hockey India elections for December 5,80.39679487179487,True,text_card,reel_text,17912159670669247,122130146793424069,True,True,66,0,0,0,,83,0
+2026-11-28 16:26,INDIA NEWS,Yogi Adityanath boasts zero Gen Z protests across UP's 26 crore population,83.39679487179487,True,text_card,reel_text,18119286287468585,122130149001424069,True,True,95,1,0,0,,113,1
 2026-11-28 18:46,INDIA NEWS,Bengaluru police shoot serial molester facing 15 assault cases.,61.3125,True,text_card,reel_text,18078686936744287,122130165753424069,True,True,117,0,0,0,,151,1
 2026-11-28 19:46,INDIA NEWS,"Union government’s focus on quantum technologies will benefit engineering students, says NSTL scientist",68.31481481481481,True,text_card,reel_text,17895957588447582,122130172389424069,True,True,67,0,0,0,,76,0
 2026-11-28 20:46,INDIAN CINEMA,'Hanuman Ansh' director credits online buzz,66.16938775510204,True,text_card,reel_text,18136211584767839,122130178887424069,True,True,119,1,0,0,,140,2
 2026-11-29 04:15,INDIAN CINEMA,"Rajinikanth earned just Rs 2,000 for 1976 classic Moondru Mudichu",77.247,True,text_card,reel_text,17920527615262531,122130222417424069,True,True,231,0,0,0,,300,0
 2026-11-29 05:45,INDIA NEWS,Thirteen people including four children die in tragic Jharkhand highway crash,69.3969512195122,True,text_card,reel_text,18142702189713991,122130231759424069,True,True,115,0,0,0,,130,0
-2026-11-29 06:36,INDIAN CINEMA,Ayushmann Khurrana's new movie hits 18 crore worldwide in two days,77.10816326530612,True,text_card,reel_text,18363911941251087,122130242871424069,True,True,156,1,0,0,,188,1
+2026-11-29 06:36,INDIAN CINEMA,Ayushmann Khurrana's new movie hits 18 crore worldwide in two days,77.10816326530612,True,text_card,reel_text,18363911941251087,122130242871424069,True,True,157,1,0,0,,189,1
 2026-11-29 07:55,INDIA NEWS,Centre proposes 50% more Lok Sabha seats with state ratios frozen,88.73076923076923,True,text_card,reel_text,17931844401185125,122130250785424069,True,True,18,0,0,0,,22,0
 2026-11-29 09:05,INDIA NEWS,Bihar woman and lover kill mother-in-law after being caught together,55.366455696202536,True,text_card,reel_text,18103281395429336,122130257547424069,True,True,137,0,0,0,,159,0
-2026-11-29 10:25,INDIA NEWS,Congress resists upcoming delimitation bill over South India seat loss fears,68.291875,True,text_card,reel_text,18115442342244000,122130271491424069,True,True,99,0,0,0,,128,0
+2026-11-29 10:25,INDIA NEWS,Congress resists upcoming delimitation bill over South India seat loss fears,68.291875,True,text_card,reel_text,18115442342244000,122130271491424069,True,True,100,0,0,0,,129,0
 2026-11-29 22:35,INDIA NEWS,Centre's Delimitation Push: How Numbers Stack Up For NDA In Lok Sabha,70.73076923076923,True,text_card,reel_text,18107790080013338,122130349911424069,True,True,100,0,0,0,,120,0
 2026-11-29 23:37,INDIA NEWS,75-Year-Old Paralysed Man Found Lying On Floor In Locked Delhi Home,69.36883116883116,True,text_card,reel_text,17918920314514482,122130358137424069,True,True,107,0,0,0,,135,0
 2026-11-30 04:46,INDIAN CINEMA,Suriya film crosses ₹153 crore as Nayanthara starrer hits ₹21 crore,71.18571428571428,True,text_card,reel_text,17996219427074608,122130404319424069,True,True,129,2,0,0,,152,2
@@ -942,7 +942,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-04 11:07,INDIAN CINEMA,Nick Jonas celebrates eight years of marriage with Priyanka Chopra,77.45119047619048,True,text_card,reel_text,18119402102036968,122131045653424069,True,True,105,1,0,0,,129,1
 2026-12-04 13:59,BREAKING NEWS,High Court questions Salman Khan film over song showing soldiers drinking,126.8530303030303,True,text_card,reel_text,18156741769551171,122131065351424069,True,True,127,0,0,0,,158,0
 2026-12-04 22:51,INDIA NEWS,"PM Modi To Visit Canada On Dec 11-12, First Bilateral Trip Since 2015",86.32631578947368,True,text_card,reel_text,18117300854203573,122131126053424069,True,True,69,0,0,0,,89,0
-2026-12-05 08:55,INDIA NEWS,MP denies buying votes during key delimitation bill voting in Parliament,73.21417910447761,True,text_card,reel_text,18132040579645690,122131172925424069,True,True,43,0,0,0,,51,0
+2026-12-05 08:55,INDIA NEWS,MP denies buying votes during key delimitation bill voting in Parliament,73.21417910447761,True,text_card,reel_text,18132040579645690,122131172925424069,True,True,44,0,0,0,,52,0
 2026-12-05 13:47,INDIA NEWS,Man-eating tiger that killed two people escapes Vandalur Zoo rescue centre,75.37685185185185,True,text_card,reel_text,17872939635662390,122131196463424069,True,True,105,1,0,0,,153,1
 2026-12-05 22:55,INDIA NEWS,"Bangladesh emerging as new epicentre of terrorism, says West Bengal CM",78.42596153846154,True,text_card,reel_text,18134447345484166,122131252167424069,True,True,65,0,0,0,,75,0
 2026-12-06 02:18,INDIA NEWS,Trinamool MP defends himself against traitor accusations in Parliament.,68.21417910447761,True,text_card,reel_text,18204775819384610,122131270329424069,True,True,98,0,0,0,,131,0
@@ -954,9 +954,9 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-07 19:36,INDIA NEWS,ED arrests TMC MP in Rs 60-crore case,61.368367346938776,True,text_card,reel_text,18145670029615932,122131504773424069,True,True,61,0,0,0,,77,0
 2026-12-08 05:27,INDIA NEWS,Four tigers die in 48 hours at Maharashtra wildlife sanctuary,84.2098484848485,True,text_card,reel_text,18099899897144853,122131559409424069,True,True,102,1,0,0,,142,1
 2026-12-08 09:13,INDIAN CINEMA,Shah Rukh Khan plans major projects with SS Rajamouli and Sukumar.,68.49545454545455,True,text_card,reel_text,18473860360143447,122131576767424069,True,True,148,0,0,0,,193,0
-2026-12-08 21:31,BREAKING NEWS,Nine people including five children drown after boat capsizes in Bihar,96.45326086956521,True,text_card,reel_text,18422633605083370,122131661187424069,True,True,29,0,0,0,,38,0
-2026-12-09 06:55,INDIA NEWS,Police hunt and shoot dead black panther near Chennai in 1983,63.467045454545456,True,text_card,reel_text,17921270514496193,122131710729424069,True,True,113,1,0,0,,172,1
-2026-12-09 12:27,INDIAN CINEMA,Katrina Kaif and Vicky Kaushal shield baby son during first public outing.,69.0046875,True,text_card,reel_text,18099980828662298,122131739475424069,True,True,,,,,,,
-2026-12-09 18:56,BREAKING NEWS,Nipah virus deaths linked to palm toddy trigger alert in Telangana,105.54302325581395,True,text_card,reel_text,18147377587715013,122131784337424069,True,True,,,,,,,
-2026-12-10 03:43,INDIAN CINEMA,Nolan's The Odyssey earns record 19 Critics Choice nominations,76.9828125,True,text_card,reel_text,18650033797039766,122131840203424069,True,True,,,,,,,
-2026-12-10 09:58,INDIA NEWS,PM Modi begins major four-nation tour for G20 summit in US,68.56585365853658,True,text_card,reel_text,18122309450088723,122131872141424069,True,True,,,,,,,
+2026-12-08 21:31,BREAKING NEWS,Nine people including five children drown after boat capsizes in Bihar,96.45326086956521,True,text_card,reel_text,18422633605083370,122131661187424069,True,True,49,0,0,0,,61,0
+2026-12-09 06:55,INDIA NEWS,Police hunt and shoot dead black panther near Chennai in 1983,63.467045454545456,True,text_card,reel_text,17921270514496193,122131710729424069,True,True,121,1,0,0,,184,1
+2026-12-09 12:27,INDIAN CINEMA,Katrina Kaif and Vicky Kaushal shield baby son during first public outing.,69.0046875,True,text_card,reel_text,18099980828662298,122131739475424069,True,True,148,0,0,0,,194,0
+2026-12-09 18:56,BREAKING NEWS,Nipah virus deaths linked to palm toddy trigger alert in Telangana,105.54302325581395,True,text_card,reel_text,18147377587715013,122131784337424069,True,True,83,0,0,0,,95,0
+2026-12-10 03:43,INDIAN CINEMA,Nolan's The Odyssey earns record 19 Critics Choice nominations,76.9828125,True,text_card,reel_text,18650033797039766,122131840203424069,True,True,63,0,0,0,,75,0
+2026-12-10 09:58,INDIA NEWS,PM Modi begins major four-nation tour for G20 summit in US,68.56585365853658,True,text_card,reel_text,18122309450088723,122131872141424069,True,True,9,0,0,0,,10,0
