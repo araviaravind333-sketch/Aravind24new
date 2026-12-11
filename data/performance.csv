@@ -904,13 +904,13 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-11-27 13:55,INDIA NEWS,CBI arrests fugitive in UP for illegally sending people to China,67.53662790697675,True,text_card,reel_text,18027028016931081,122129942487424069,True,True,99,0,0,0,,115,0
 2026-11-27 14:46,BREAKING NEWS,"DMK, YSRCP, and NCP show growing support for union government's delimitation bill",97.73961038961039,True,text_card,reel_text,17960743638267090,122129958609424069,True,True,106,0,0,0,,154,0
 2026-11-27 15:46,INDIAN CINEMA,Conman Sukesh Chandrashekhar sends legal notice to block upcoming Netflix documentary,80.249,True,text_card,reel_text,17998302657020590,122129970969424069,True,True,60,0,0,0,,75,0
-2026-11-27 16:26,INDIA NEWS,"Shiv Sena issues whip, directing",85.72662337662338,True,text_card,reel_text,17923421745467133,122129978595424069,True,True,107,0,0,0,,142,0
+2026-11-27 16:26,INDIA NEWS,"Shiv Sena issues whip, directing",85.72662337662338,True,text_card,reel_text,17923421745467133,122129978595424069,True,True,108,0,0,0,,142,0
 2026-11-27 18:46,INDIA NEWS,Discussions on increasing Lok Sabha seats by 50 percent before census and delimitation,88.66753246753247,True,text_card,reel_text,18100155287145136,122129996061424069,True,True,64,0,0,0,,79,0
 2026-11-27 19:46,BREAKING NEWS,Police arrest Kallakurichi TVK MLA for harassing IAS officer,92.67105263157895,True,text_card,reel_text,18115584794185735,122130002967424069,True,True,99,1,0,0,,130,1
 2026-11-27 20:46,INDIA NEWS,High Court rejects plea to stop crucial Tata Sons board meeting,67.67105263157895,True,text_card,reel_text,18121824803056747,122130010857424069,True,True,104,0,0,0,,120,0
 2026-11-28 03:56,INDIA NEWS,Shah Rukh Khan sends defamation notice to influencer over viral reel,67.59024390243903,True,text_card,reel_text,18085126790360826,122130059577424069,True,True,1238,6,0,0,,1916,6
 2026-11-28 05:36,INDIAN CINEMA,PVR INOX wins 100 crore bidding war for Golmaal 5 rights,81.468,True,text_card,reel_text,18110573371977399,122130072729424069,True,True,118,0,0,0,,132,0
-2026-11-28 06:36,INDIA NEWS,Parliament reconvenes on November 30 to start major delimitation move,76.72564102564102,True,text_card,reel_text,18111729278260673,122130083955424069,True,True,51,0,0,0,,61,0
+2026-11-28 06:36,INDIA NEWS,Parliament reconvenes on November 30 to start major delimitation move,76.72564102564102,True,text_card,reel_text,18111729278260673,122130083955424069,True,True,52,0,0,0,,62,0
 2026-11-28 07:47,INDIA NEWS,Delimitation threat to South brings INDIA bloc leaders together today,71.15131578947368,True,text_card,reel_text,18291473116290252,122130090573424069,True,True,102,0,0,0,,120,0
 2026-11-28 08:46,INDIA NEWS,Union cabinet approves delimitation changes with 50% seat increase and 25-year freeze,89.15131578947368,True,text_card,reel_text,18203242162386738,122130098757424069,True,True,105,0,0,0,,132,0
 2026-11-28 10:16,TAMIL NADU NEWS,Private school scam sparks plea for CBI probe in Madras High Court,80.29090909090908,True,text_card,reel_text,18118797044334842,122130108213424069,True,True,53,0,0,0,,68,0
@@ -928,19 +928,19 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-11-29 07:55,INDIA NEWS,Centre proposes 50% more Lok Sabha seats with state ratios frozen,88.73076923076923,True,text_card,reel_text,17931844401185125,122130250785424069,True,True,18,0,0,0,,22,0
 2026-11-29 09:05,INDIA NEWS,Bihar woman and lover kill mother-in-law after being caught together,55.366455696202536,True,text_card,reel_text,18103281395429336,122130257547424069,True,True,137,0,0,0,,159,0
 2026-11-29 10:25,INDIA NEWS,Congress resists upcoming delimitation bill over South India seat loss fears,68.291875,True,text_card,reel_text,18115442342244000,122130271491424069,True,True,100,0,0,0,,129,0
-2026-11-29 22:35,INDIA NEWS,Centre's Delimitation Push: How Numbers Stack Up For NDA In Lok Sabha,70.73076923076923,True,text_card,reel_text,18107790080013338,122130349911424069,True,True,100,0,0,0,,120,0
+2026-11-29 22:35,INDIA NEWS,Centre's Delimitation Push: How Numbers Stack Up For NDA In Lok Sabha,70.73076923076923,True,text_card,reel_text,18107790080013338,122130349911424069,True,True,101,0,0,0,,121,0
 2026-11-29 23:37,INDIA NEWS,75-Year-Old Paralysed Man Found Lying On Floor In Locked Delhi Home,69.36883116883116,True,text_card,reel_text,17918920314514482,122130358137424069,True,True,107,0,0,0,,135,0
 2026-11-30 04:46,INDIAN CINEMA,Suriya film crosses ₹153 crore as Nayanthara starrer hits ₹21 crore,71.18571428571428,True,text_card,reel_text,17996219427074608,122130404319424069,True,True,129,2,0,0,,152,2
 2026-11-30 15:08,INDIA NEWS,"Good food, great conversations: PM Modi has lunch with women MPs at Parliament",68.3054794520548,True,text_card,reel_text,17889239889652744,122130471363424069,True,True,29,0,0,0,,37,0
-2026-12-01 04:43,INDIA NEWS,NIA chargesheets former TMC MLA as key conspirator in blast case,63.28239436619718,True,text_card,reel_text,18228488980337986,122130555429424069,True,True,60,0,0,0,,76,0
-2026-12-01 12:10,INDIA NEWS,"Adopt zero-tolerance towards crime, corruption: Bihar CM tells State officials",63.38109756097561,True,text_card,reel_text,17949303525367940,122130594603424069,True,True,52,0,0,0,,60,0
+2026-12-01 04:43,INDIA NEWS,NIA chargesheets former TMC MLA as key conspirator in blast case,63.28239436619718,True,text_card,reel_text,18228488980337986,122130555429424069,True,True,61,0,0,0,,77,0
+2026-12-01 12:10,INDIA NEWS,"Adopt zero-tolerance towards crime, corruption: Bihar CM tells State officials",63.38109756097561,True,text_card,reel_text,17949303525367940,122130594603424069,True,True,52,0,0,0,,61,0
 2026-12-01 17:33,INDIA NEWS,"Injured Congress MP's flight 'blocked', Parliament comes to halt. What happened",68.19275362318841,True,text_card,reel_text,18360999148171090,122130637737424069,True,True,67,0,0,0,,79,0
 2026-12-02 09:25,BREAKING NEWS,Billionaire investing legend Warren Buffett dies at age 96,95,True,full_bleed,reel_overlay,17918547714512748,122130735597424069,True,True,27,0,0,0,,29,0
-2026-12-02 16:39,INDIAN CINEMA,'Maatrubhumi' Vs 'Eetha' advance box office collection report,71.58076923076923,True,text_card,reel_text,18137669618502730,122130786099424069,True,True,105,0,0,0,,120,0
-2026-12-03 09:10,INDIA NEWS,Delimitation Bills: AIMIM member resigns over Owaisi's absence during Lok Sabha vote,86.21417910447761,True,text_card,reel_text,18095950805199631,122130877305424069,True,True,112,0,0,0,,156,0
+2026-12-02 16:39,INDIAN CINEMA,'Maatrubhumi' Vs 'Eetha' advance box office collection report,71.58076923076923,True,text_card,reel_text,18137669618502730,122130786099424069,True,True,106,0,0,0,,121,0
+2026-12-03 09:10,INDIA NEWS,Delimitation Bills: AIMIM member resigns over Owaisi's absence during Lok Sabha vote,86.21417910447761,True,text_card,reel_text,18095950805199631,122130877305424069,True,True,113,0,0,0,,158,0
 2026-12-03 19:13,INDIA NEWS,BEML wins ₹768 crore Defence deal for automated mine buriers,86.28548387096774,True,text_card,reel_text,17884410858631096,122130952329424069,True,True,41,0,0,0,,49,0
 2026-12-04 11:07,INDIAN CINEMA,Nick Jonas celebrates eight years of marriage with Priyanka Chopra,77.45119047619048,True,text_card,reel_text,18119402102036968,122131045653424069,True,True,105,1,0,0,,129,1
-2026-12-04 13:59,BREAKING NEWS,High Court questions Salman Khan film over song showing soldiers drinking,126.8530303030303,True,text_card,reel_text,18156741769551171,122131065351424069,True,True,127,0,0,0,,158,0
+2026-12-04 13:59,BREAKING NEWS,High Court questions Salman Khan film over song showing soldiers drinking,126.8530303030303,True,text_card,reel_text,18156741769551171,122131065351424069,True,True,128,0,0,0,,158,0
 2026-12-04 22:51,INDIA NEWS,"PM Modi To Visit Canada On Dec 11-12, First Bilateral Trip Since 2015",86.32631578947368,True,text_card,reel_text,18117300854203573,122131126053424069,True,True,69,0,0,0,,89,0
 2026-12-05 08:55,INDIA NEWS,MP denies buying votes during key delimitation bill voting in Parliament,73.21417910447761,True,text_card,reel_text,18132040579645690,122131172925424069,True,True,44,0,0,0,,52,0
 2026-12-05 13:47,INDIA NEWS,Man-eating tiger that killed two people escapes Vandalur Zoo rescue centre,75.37685185185185,True,text_card,reel_text,17872939635662390,122131196463424069,True,True,105,1,0,0,,153,1
@@ -951,14 +951,14 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-06 19:21,INDIA NEWS,PM Modi promises permanent solution for Madurai Thirupparankundram deepam dispute,65.31153846153846,True,text_card,reel_text,18232133650336223,122131363035424069,True,True,94,2,0,0,,121,2
 2026-12-07 00:33,INDIA NEWS,Lok Sabha passes bill to redraw electoral map and implement women quota,68.21417910447761,True,text_card,reel_text,18122824298049441,122131400535424069,True,True,59,0,0,0,,73,0
 2026-12-07 06:54,INDIAN CINEMA,Actor Jimmy Shergill gets debut role while seeking assistant director job,64.45119047619048,True,text_card,reel_text,18475772848185937,122131429125424069,True,True,138,0,0,0,,179,0
-2026-12-07 19:36,INDIA NEWS,ED arrests TMC MP in Rs 60-crore case,61.368367346938776,True,text_card,reel_text,18145670029615932,122131504773424069,True,True,61,0,0,0,,77,0
+2026-12-07 19:36,INDIA NEWS,ED arrests TMC MP in Rs 60-crore case,61.368367346938776,True,text_card,reel_text,18145670029615932,122131504773424069,True,True,62,0,0,0,,79,0
 2026-12-08 05:27,INDIA NEWS,Four tigers die in 48 hours at Maharashtra wildlife sanctuary,84.2098484848485,True,text_card,reel_text,18099899897144853,122131559409424069,True,True,102,1,0,0,,142,1
 2026-12-08 09:13,INDIAN CINEMA,Shah Rukh Khan plans major projects with SS Rajamouli and Sukumar.,68.49545454545455,True,text_card,reel_text,18473860360143447,122131576767424069,True,True,148,0,0,0,,193,0
-2026-12-08 21:31,BREAKING NEWS,Nine people including five children drown after boat capsizes in Bihar,96.45326086956521,True,text_card,reel_text,18422633605083370,122131661187424069,True,True,49,0,0,0,,61,0
+2026-12-08 21:31,BREAKING NEWS,Nine people including five children drown after boat capsizes in Bihar,96.45326086956521,True,text_card,reel_text,18422633605083370,122131661187424069,True,True,50,0,0,0,,61,0
 2026-12-09 06:55,INDIA NEWS,Police hunt and shoot dead black panther near Chennai in 1983,63.467045454545456,True,text_card,reel_text,17921270514496193,122131710729424069,True,True,121,1,0,0,,184,1
-2026-12-09 12:27,INDIAN CINEMA,Katrina Kaif and Vicky Kaushal shield baby son during first public outing.,69.0046875,True,text_card,reel_text,18099980828662298,122131739475424069,True,True,148,0,0,0,,194,0
-2026-12-09 18:56,BREAKING NEWS,Nipah virus deaths linked to palm toddy trigger alert in Telangana,105.54302325581395,True,text_card,reel_text,18147377587715013,122131784337424069,True,True,83,0,0,0,,95,0
-2026-12-10 03:43,INDIAN CINEMA,Nolan's The Odyssey earns record 19 Critics Choice nominations,76.9828125,True,text_card,reel_text,18650033797039766,122131840203424069,True,True,63,0,0,0,,75,0
-2026-12-10 09:58,INDIA NEWS,PM Modi begins major four-nation tour for G20 summit in US,68.56585365853658,True,text_card,reel_text,18122309450088723,122131872141424069,True,True,9,0,0,0,,10,0
-2026-12-11 01:34,BREAKING NEWS,Supreme Court bans flag hoisting near disputed Madurai dargah tree.,98.52625,True,text_card,reel_text,18025239797952709,122131966161424069,True,True,,,,,,,
-2026-12-11 09:40,INDIA NEWS,"Assam clears Rs 1,500 crore flood relief package for 50,000 families",81.45588235294117,True,text_card,reel_text,18135604709483020,122132005743424069,True,True,,,,,,,
+2026-12-09 12:27,INDIAN CINEMA,Katrina Kaif and Vicky Kaushal shield baby son during first public outing.,69.0046875,True,text_card,reel_text,18099980828662298,122131739475424069,True,True,149,0,0,0,,195,0
+2026-12-09 18:56,BREAKING NEWS,Nipah virus deaths linked to palm toddy trigger alert in Telangana,105.54302325581395,True,text_card,reel_text,18147377587715013,122131784337424069,True,True,84,0,0,0,,96,0
+2026-12-10 03:43,INDIAN CINEMA,Nolan's The Odyssey earns record 19 Critics Choice nominations,76.9828125,True,text_card,reel_text,18650033797039766,122131840203424069,True,True,74,0,0,0,,86,0
+2026-12-10 09:58,INDIA NEWS,PM Modi begins major four-nation tour for G20 summit in US,68.56585365853658,True,text_card,reel_text,18122309450088723,122131872141424069,True,True,105,1,0,0,,126,1
+2026-12-11 01:34,BREAKING NEWS,Supreme Court bans flag hoisting near disputed Madurai dargah tree.,98.52625,True,text_card,reel_text,18025239797952709,122131966161424069,True,True,110,0,0,0,,145,0
+2026-12-11 09:40,INDIA NEWS,"Assam clears Rs 1,500 crore flood relief package for 50,000 families",81.45588235294117,True,text_card,reel_text,18135604709483020,122132005743424069,True,True,10,0,0,0,,12,0
