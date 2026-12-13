@@ -542,7 +542,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-11-01 12:06,BREAKING NEWS,Delhi to Agra bullet train cuts travel time to 59 minutes.,92,False,full_bleed,,18485155591115348,122125581363424069,True,True,5,0,0,0,0,,0
 2026-11-01 13:26,BREAKING NEWS,Six Indians stranded near remote Nepal lake await urgent helicopter rescue,99,True,text_card,reel_text,18110190926210193,122125589901424069,True,True,104,0,0,0,,122,1
 2026-11-01 14:46,INDIA NEWS,Telangana CM compares PM Modi to Ravana in sharp political attack,71,False,full_bleed,,17876978778584718,122125598133424069,True,True,7,0,0,0,0,,0
-2026-11-01 17:26,INDIAN CINEMA,Leaked videos reveal actor Nani plays chef and outlaw,74,True,text_card,reel_text,18116449784329380,122125614705424069,True,True,690,4,0,0,,1079,5
+2026-11-01 17:26,INDIAN CINEMA,Leaked videos reveal actor Nani plays chef and outlaw,74,True,text_card,reel_text,18116449784329380,122125614705424069,True,True,692,4,0,0,,1081,5
 2026-11-01 18:26,INDIA NEWS,Mamata Banerjee slams central exercise as special relief for the BJP,68,True,text_card,reel_text,17918631369464596,122125622475424069,True,True,68,0,0,0,,84,0
 2026-11-01 20:06,INDIA NEWS,Andhra civic polls spark 275 cases as Jagan demands repoll over clashes,76,True,text_card,reel_text,18132190736306383,122125633389424069,True,True,23,0,0,0,,36,0
 2026-11-01 20:26,INDIAN CINEMA,Ramayana pre-sales cross Rs 36 crore but lag behind Yash's Toxic.,85,True,text_card,reel_text,18218987716353619,122125636533424069,True,True,123,0,0,0,,150,0
@@ -693,7 +693,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-11-12 10:55,INDIA NEWS,CM directs officials to strengthen arguments in Supreme Court on Krishna waters,78.74549999999999,False,full_bleed,,18193545550414656,122127425463424069,True,True,6,0,0,0,0,,0
 2026-11-12 12:05,INDIAN CINEMA,SHOCKING: Amitabh Bachchan's Jalsa at centre of family DISPUTE,80.39324324324323,True,full_bleed,reel_overlay,17916793377497808,122127433299424069,True,True,2588,7,0,4,,4872,11
 2026-11-12 13:05,BREAKING NEWS,From Kismet to Dhurandhar and Ramayana,111.39324324324325,True,text_card,reel_text,18081895994394868,122127444159424069,True,True,144,0,0,0,,173,1
-2026-11-12 14:05,BREAKING NEWS,Alia Bhatt guides Kiara Advani on returning to work after motherhood,106.26447368421053,True,full_bleed,reel_overlay,18081599204710195,122127452151424069,True,True,1472,8,0,0,,1933,8
+2026-11-12 14:05,BREAKING NEWS,Alia Bhatt guides Kiara Advani on returning to work after motherhood,106.26447368421053,True,full_bleed,reel_overlay,18081599204710195,122127452151424069,True,True,1472,8,0,0,,1934,8
 2026-11-12 15:06,INDIA NEWS,Dubai NRI loses ₹2.11 crore to fake Telegram investment scam,86.6891089108911,True,text_card,reel_text,18131821741827305,122127457923424069,True,True,104,0,0,0,,113,0
 2026-11-12 16:05,BREAKING NEWS,Karan Johar slams Bollywood stars for demanding VFX budgets over acting.,97.125,True,text_card,reel_text,18111555983179248,122127464637424069,True,True,1333,1,0,1,,1846,2
 2026-11-12 22:25,BREAKING NEWS,Shah Rukh Khan's Rs 300 crore home includes a cryotherapy chamber.,96.47105263157894,True,text_card,reel_text,17967041052233684,122127505803424069,True,True,253,0,0,0,,343,0
@@ -962,8 +962,8 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-10 09:58,INDIA NEWS,PM Modi begins major four-nation tour for G20 summit in US,68.56585365853658,True,text_card,reel_text,18122309450088723,122131872141424069,True,True,105,1,0,0,,126,1
 2026-12-11 01:34,BREAKING NEWS,Supreme Court bans flag hoisting near disputed Madurai dargah tree.,98.52625,True,text_card,reel_text,18025239797952709,122131966161424069,True,True,111,0,0,0,,146,0
 2026-12-11 09:40,INDIA NEWS,"Assam clears Rs 1,500 crore flood relief package for 50,000 families",81.45588235294117,True,text_card,reel_text,18135604709483020,122132005743424069,True,True,22,0,0,0,,24,0
-2026-12-11 16:03,INDIA NEWS,RBI prepares to pause interest rate hikes in February,80.55,True,text_card,reel_text,18104890799468896,122132053287424069,True,True,60,0,0,1,,77,1
+2026-12-11 16:03,INDIA NEWS,RBI prepares to pause interest rate hikes in February,80.55,True,text_card,reel_text,18104890799468896,122132053287424069,True,True,68,0,0,1,,84,1
 2026-12-12 02:44,TAMIL NADU NEWS,DMK MLA arrested from airport over harassment of woman government official,72.95,True,text_card,reel_text,17991093714104106,122132120901424069,True,True,112,0,0,0,,139,0
-2026-12-12 09:30,INDIA NEWS,"50,000 students break world record by reciting multiplication tables together",74.99411764705883,True,text_card,reel_text,18598439407068666,122132159295424069,True,True,19,0,0,0,,27,0
-2026-12-13 01:28,BREAKING NEWS,Donald Trump confirms bilateral meeting with PM Narendra Modi soon,96.76071428571429,True,text_card,reel_text,17920379613514817,122132262405424069,True,True,,,,,,,
-2026-12-13 08:38,BREAKING NEWS,Amitabh Bachchan warns Rajinikanth and Chiranjeevi to avoid politics,96.99444444444444,True,text_card,reel_text,18129943021687342,122132303823424069,True,True,,,,,,,
+2026-12-12 09:30,INDIA NEWS,"50,000 students break world record by reciting multiplication tables together",74.99411764705883,True,text_card,reel_text,18598439407068666,122132159295424069,True,True,34,0,0,0,,43,0
+2026-12-13 01:28,BREAKING NEWS,Donald Trump confirms bilateral meeting with PM Narendra Modi soon,96.76071428571429,True,text_card,reel_text,17920379613514817,122132262405424069,True,True,105,0,0,0,,121,0
+2026-12-13 08:38,BREAKING NEWS,Amitabh Bachchan warns Rajinikanth and Chiranjeevi to avoid politics,96.99444444444444,True,text_card,reel_text,18129943021687342,122132303823424069,True,True,101,0,0,0,,136,0
