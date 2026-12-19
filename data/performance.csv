@@ -607,7 +607,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-11-06 00:46,INDIA NEWS,Tamil Nadu orders war-footing survey to assess severe cyclone damage,73.95919540229885,True,text_card,reel_text,18098376530236594,122126363463424069,True,True,62,0,0,0,,65,0
 2026-11-06 02:40,INDIA NEWS,Centre plans rank-based system for NEET-PG admissions from 2027.,85.02616279069767,False,full_bleed,,17987141955065088,122126371863424069,True,True,4,0,0,0,0,,0
 2026-11-06 09:46,INDIAN CINEMA,Vijay Sethupathi becomes first Indian to present at International Emmy Awards.,82.69166666666666,True,text_card,reel_text,18377516479209641,122126414499424069,True,True,224,1,1,0,,316,2
-2026-11-06 10:59,INDIAN CINEMA,Kareena Kapoor calls herself poster girl for pure talent from nepotism,85.12058823529412,True,full_bleed,reel_overlay,18079462442722892,122126421975424069,True,True,1102,0,0,0,,1302,0
+2026-11-06 10:59,INDIAN CINEMA,Kareena Kapoor calls herself poster girl for pure talent from nepotism,85.12058823529412,True,full_bleed,reel_overlay,18079462442722892,122126421975424069,True,True,1105,0,0,0,,1305,0
 2026-11-06 12:06,INDIA NEWS,Democrats sweep US midterms as Indian-American lawmakers win re-election,84.0386075949367,True,full_bleed,reel_overlay,17972236487962216,122126427381424069,True,True,253,2,0,0,,349,2
 2026-11-06 12:10,INDIA NEWS,"Farooq Meets Rebel NC MLAs, Omar Stays Firm, Aga Ruhullah Resigns",71.98076923076923,True,text_card,reel_text,18051307601821007,122126427921424069,True,True,94,0,0,0,,125,0
 2026-11-06 14:18,TAMIL NADU NEWS,TN Governor honors Avadi Air Force unit and elite NSG commandos,64.59615384615384,False,full_bleed,,17954862675334537,122126459925424069,True,True,4,0,0,0,0,,0
@@ -630,7 +630,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-11-07 19:06,BREAKING NEWS,Ayodhya lights 30 lakh diyas to set ninth world record,90.01978021978022,False,full_bleed,,18098990561430801,122126678655424069,True,True,5,0,0,0,0,,0
 2026-11-07 20:46,INDIA NEWS,"BJP will rule India for 15 more years, predicts astrologer.",65.07055555555556,True,text_card,reel_text,17998390020020303,122126689779424069,True,True,99,0,0,0,,124,0
 2026-11-07 21:26,INDIA NEWS,Deceased candidate wins local body seat in Andhra Pradesh,66.07055555555556,True,text_card,reel_text,17907070677355149,122126694879424069,True,True,96,0,0,0,,112,0
-2026-11-07 23:36,INDIAN CINEMA,Alia Bhatt shares adorable Ramayana set photos of Ranbir Kapoor and Raha.,72.68333333333334,True,text_card,reel_text,18349321387280682,122126708073424069,True,True,339,1,0,0,,474,2
+2026-11-07 23:36,INDIAN CINEMA,Alia Bhatt shares adorable Ramayana set photos of Ranbir Kapoor and Raha.,72.68333333333334,True,text_card,reel_text,18349321387280682,122126708073424069,True,True,340,1,0,0,,475,2
 2026-11-08 01:06,INDIA NEWS,Sustainable Development Council unveils nationwide citizen driven initiative for sustainable India,66.99157303370787,False,full_bleed,,18132708589871587,122126717193424069,True,True,2,0,0,0,0,,0
 2026-11-08 02:36,INDIAN CINEMA,Simbu's 8-minute Arasan promo faces delay over pending Anirudh score,72.69166666666666,True,text_card,reel_text,17993104883863054,122126728653424069,True,True,168,0,0,0,,202,0
 2026-11-08 03:36,INDIAN CINEMA,Suriya's Scene takes box office lead over Nayanthara's Mookuthi Amman 2.,78.83225806451613,True,text_card,reel_text,17925798894447284,122126734077424069,True,True,216,1,0,0,,276,1
@@ -844,7 +844,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-11-23 07:16,INDIAN CINEMA,Dhanush's Operation Mole collects 33 crore rupees in two days,80.82222222222222,True,text_card,reel_text,18160728889517558,122129239113424069,True,True,355,6,0,0,,435,6
 2026-11-23 08:16,INDIAN CINEMA,Big-budget spy thriller starring Ajay Devgn targets 2028 release,76.9267441860465,True,text_card,reel_text,18083569046549849,122129245215424069,True,True,105,0,0,0,,119,0
 2026-11-23 09:06,BREAKING NEWS,Akshay Kumar sets his clothes on fire during live Mumbai stunt,132.3625,True,text_card,reel_text,18458668216123976,122129249631424069,True,True,280,0,0,0,,331,0
-2026-11-23 11:36,INDIAN CINEMA,Ajith Kumar and Shalini go viral after romantic Chennai car drive,86.9267441860465,True,text_card,reel_text,18100661729440253,122129262405424069,True,True,1320,9,0,0,,1719,10
+2026-11-23 11:36,INDIAN CINEMA,Ajith Kumar and Shalini go viral after romantic Chennai car drive,86.9267441860465,True,text_card,reel_text,18100661729440253,122129262405424069,True,True,1320,9,0,0,,1720,10
 2026-11-23 13:06,INDIA NEWS,Sixteen suspended university students stage victory march after High Court win.,65.22234042553191,True,text_card,reel_text,18120799399790016,122129269155424069,True,True,82,0,0,0,,95,0
 2026-11-23 14:06,BREAKING NEWS,Deepika Padukone struggled to play a maid during her acting class,91.28260869565217,True,text_card,reel_text,17883202566629768,122129281077424069,True,True,349,0,0,0,,518,0
 2026-11-23 15:15,BREAKING NEWS,India becomes Asia’s third strongest power in new global report,100.22925531914893,True,text_card,reel_text,18162364762508237,122129287935424069,True,True,100,0,0,0,,117,0
@@ -975,7 +975,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-15 10:59,INDIAN CINEMA,Singer James Taylor's USD 3.7 mn Massachusetts estate reduces,69.64545454545454,True,text_card,reel_text,17970087171232576,122132591721424069,True,True,22,0,0,0,,27,0
 2026-12-15 17:25,BREAKING NEWS,Tamil Nadu Assembly demands Lok Sabha seats remain frozen at 543,114,True,text_card,reel_text,17916983688586545,122132634609424069,True,True,42,0,0,0,,60,0
 2026-12-16 06:59,BREAKING NEWS,BIG shake-up in the 2027 release calendar – Varanasi postponed,96.78999999999999,True,text_card,reel_text,17915668581310857,122132707671424069,True,True,109,0,0,0,,136,0
-2026-12-16 11:17,INDIAN CINEMA,Kajol reveals daughter Nysa has no interest in Bollywood acting,68.22857142857143,True,text_card,reel_text,18173319928471748,122132727657424069,True,True,149,1,0,0,,179,1
+2026-12-16 11:17,INDIAN CINEMA,Kajol reveals daughter Nysa has no interest in Bollywood acting,68.22857142857143,True,text_card,reel_text,18173319928471748,122132727657424069,True,True,149,1,0,0,,180,1
 2026-12-16 22:25,BREAKING NEWS,Congress leader Kamal Kishore shot dead by gunmen in Chandigarh,91.57380952380953,True,text_card,reel_text,18106233500069584,122132806983424069,True,True,98,0,0,0,,127,0
 2026-12-17 03:01,INDIA NEWS,Ajit Doval's Deputy Pavan Kapoor To Succeed Vikram Misri As Foreign Secretary,71.56585365853658,True,text_card,reel_text,18121734683005500,122132829249424069,True,True,104,0,0,0,,121,0
 2026-12-17 04:52,BREAKING NEWS,44 miners remain trapped after blast in West Bengal coal mine,107.57380952380953,True,text_card,reel_text,18167415028509863,122132837637424069,True,True,52,0,0,0,,67,0
@@ -984,15 +984,15 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-17 21:09,TAMIL NADU NEWS,Vandalur tiger trail: Day-wise updates,87,True,text_card,reel_text,17983735550916656,122132935191424069,True,True,60,0,0,0,,69,0
 2026-12-17 22:22,BREAKING NEWS,"Son Missing After Asansol Mine Blast, Father Dies Of Shock",108.54285714285714,True,text_card,reel_text,18122323279817223,122132941617424069,True,True,101,0,0,0,,127,0
 2026-12-18 02:31,BREAKING NEWS,High Court Warns Vijay Government Of President's Rule Over Non-Compliance Of Orders,93.6175,True,text_card,reel_text,18123569732103513,122132965551424069,True,True,121,0,0,0,,104,0
-2026-12-18 05:16,BREAKING NEWS,Microsoft Azure outage disrupts IndiGo flights across India grounding over 270 planes,102.525,True,text_card,reel_text,18159691813478044,122132977575424069,True,True,31,0,0,0,,38,0
+2026-12-18 05:16,BREAKING NEWS,Microsoft Azure outage disrupts IndiGo flights across India grounding over 270 planes,102.525,True,text_card,reel_text,18159691813478044,122132977575424069,True,True,32,0,0,0,,39,0
 2026-12-18 09:33,BREAKING NEWS,E-governance agency gets nod to link CAN & Aadhaar to curb identity fraud,90,True,text_card,reel_text,18122496164601071,122133002349424069,True,True,38,0,0,0,,39,0
-2026-12-18 11:18,BREAKING NEWS,Shots fired at singer Guru Randhawa's Punjab home months,96.69285714285715,True,text_card,reel_text,18000780411059393,122133009993424069,True,True,80,0,0,0,,94,1
-2026-12-18 17:50,INDIA NEWS,Government Benefits Cannot Be Denied Over Name Deleted In SIR: Supreme Court,78.69285714285715,True,text_card,reel_text,18134010052867973,122133062361424069,True,True,31,0,0,0,,39,0
-2026-12-18 23:20,INDIA NEWS,"Indian Navy, Mauritius Coast Guard seize drugs worth ₹540 crore in joint operation",59.69285714285714,True,text_card,reel_text,17952525669359287,122133102123424069,True,True,26,0,0,0,,32,0
-2026-12-19 02:27,TAMIL NADU NEWS,"Supreme Court tells judges to avoid sweeping comments on religion, communities",78,True,text_card,reel_text,18106190579531392,122133118329424069,True,True,22,0,0,0,,29,0
-2026-12-19 05:41,INDIAN CINEMA,Salman Khan: 'Rajinikanth is the nicest human being',81.45,True,text_card,reel_text,17924012232461423,122133131373424069,True,True,,,,,,,
-2026-12-19 06:36,INDIAN CINEMA,'Eetha' vs 'Gunmaaster G9' box office collections day 15 vs day 22,74.27857142857142,True,text_card,reel_text,18348396271279146,122133135213424069,True,True,,,,,,,
-2026-12-19 12:20,BREAKING NEWS,Film producer Ravindhar among three arrested in ₹8.84-crore Puducherry Dental College cyber fraud,98,True,text_card,reel_text,18105454220400653,122133160779424069,True,True,,,,,,,
-2026-12-19 18:31,BREAKING NEWS,Poll fraud movement exposes government and targets Election Commission accountability,101.55952380952381,True,text_card,reel_text,17993213751104811,122133196797424069,True,True,,,,,,,
-2026-12-19 22:04,BREAKING NEWS,Vijay’s Porur property row: DMK leader A. Raja alleges NOC raised Tamil Nadu,93,True,text_card,reel_text,17926937724526018,122133222285424069,True,True,,,,,,,
-2026-12-19 23:19,TAMIL NADU NEWS,Tamil Nadu approves ₹76 crore water pipeline among 104 civic works,86,True,text_card,reel_text,18032372807740159,122133228651424069,True,True,,,,,,,
+2026-12-18 11:18,BREAKING NEWS,Shots fired at singer Guru Randhawa's Punjab home months,96.69285714285715,True,text_card,reel_text,18000780411059393,122133009993424069,True,True,88,0,0,0,,102,1
+2026-12-18 17:50,INDIA NEWS,Government Benefits Cannot Be Denied Over Name Deleted In SIR: Supreme Court,78.69285714285715,True,text_card,reel_text,18134010052867973,122133062361424069,True,True,49,0,0,0,,66,0
+2026-12-18 23:20,INDIA NEWS,"Indian Navy, Mauritius Coast Guard seize drugs worth ₹540 crore in joint operation",59.69285714285714,True,text_card,reel_text,17952525669359287,122133102123424069,True,True,52,0,0,0,,64,0
+2026-12-19 02:27,TAMIL NADU NEWS,"Supreme Court tells judges to avoid sweeping comments on religion, communities",78,True,text_card,reel_text,18106190579531392,122133118329424069,True,True,101,0,0,0,,117,0
+2026-12-19 05:41,INDIAN CINEMA,Salman Khan: 'Rajinikanth is the nicest human being',81.45,True,text_card,reel_text,17924012232461423,122133131373424069,True,True,143,0,0,0,,168,0
+2026-12-19 06:36,INDIAN CINEMA,'Eetha' vs 'Gunmaaster G9' box office collections day 15 vs day 22,74.27857142857142,True,text_card,reel_text,18348396271279146,122133135213424069,True,True,104,0,0,0,,127,0
+2026-12-19 12:20,BREAKING NEWS,Film producer Ravindhar among three arrested in ₹8.84-crore Puducherry Dental College cyber fraud,98,True,text_card,reel_text,18105454220400653,122133160779424069,True,True,98,0,0,0,,134,0
+2026-12-19 18:31,BREAKING NEWS,Poll fraud movement exposes government and targets Election Commission accountability,101.55952380952381,True,text_card,reel_text,17993213751104811,122133196797424069,True,True,26,0,0,0,,32,0
+2026-12-19 22:04,BREAKING NEWS,Vijay’s Porur property row: DMK leader A. Raja alleges NOC raised Tamil Nadu,93,True,text_card,reel_text,17926937724526018,122133222285424069,True,True,85,0,0,0,,109,0
+2026-12-19 23:19,TAMIL NADU NEWS,Tamil Nadu approves ₹76 crore water pipeline among 104 civic works,86,True,text_card,reel_text,18032372807740159,122133228651424069,True,True,52,0,0,0,,66,0
