@@ -503,7 +503,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-10-29 17:26,BREAKING NEWS,NTK YouTuber Saattai Duraimurugan seeks anticipatory bail over derogatory video,93,False,full_bleed,,18103299527643268,122125129719424069,True,True,6,0,0,0,0,,0
 2026-10-29 18:26,BREAKING NEWS,Supreme Court reviews RBI bank KYC rules to curb cyber fraud,95,False,full_bleed,,18129426976876681,122125137471424069,True,True,5,0,0,0,0,,0
 2026-10-29 19:26,INDIA NEWS,"PM Modi launches Rs 14,000 crore projects in Gujarat",89,True,full_bleed,reel_overlay,18074942126780709,122125145385424069,True,True,163,0,0,0,,217,0
-2026-10-29 20:07,INDIAN CINEMA,Junglywood trailer out: Shaan R Grover leads,67,True,text_card,reel_text,18020554613949482,122125150047424069,True,True,146,47,1,0,,1652,48
+2026-10-29 20:07,INDIAN CINEMA,Junglywood trailer out: Shaan R Grover leads,67,True,text_card,reel_text,18020554613949482,122125150047424069,True,True,146,46,1,0,,1652,47
 2026-10-29 21:17,INDIA NEWS,"'Take A Bow, Anand Sir': Hrithik Roshan Applauds Super Infinity Initiative",63,True,text_card,reel_text,17991476043078517,122125159371424069,True,True,129,0,0,0,,154,0
 2026-10-29 21:26,INDIA NEWS,Youth stabbed to death in Kozhikode following fight with acquaintances,78,True,text_card,reel_text,18286656757288548,122125159989424069,True,True,144,0,0,0,,170,0
 2026-10-29 22:18,INDIA NEWS,College student dies after bike hits pedestrian and crashes into car,66,True,text_card,reel_text,18357745618175628,122125166367424069,True,True,76,0,0,0,,96,0
@@ -1008,21 +1008,21 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-21 00:56,BREAKING NEWS,CBI books ASI officials over Rs 80 lakh garden maintenance scam.,94,True,text_card,reel_text,18122899127014103,122133386223424069,True,True,60,0,0,0,,78,0
 2026-12-21 01:56,INDIA NEWS,Two Indian seafarers escape safely after drone strikes Black Sea tanker,74.475,True,text_card,reel_text,18119231465177552,122133391713424069,True,True,76,0,0,0,,89,0
 2026-12-21 02:56,INDIA NEWS,Four-year-old boy dies in Bengaluru hit-and-run near government school,85.475,True,text_card,reel_text,18127581617317906,122133396423424069,True,True,154,0,0,0,,197,0
-2026-12-21 03:07,INDIA NEWS,Apna Dal worker collapses and dies after attending Varanasi rally,79.24473684210525,True,text_card,reel_text,18116628569226520,122133397479424069,True,True,73,0,0,0,,81,0
+2026-12-21 03:07,INDIA NEWS,Apna Dal worker collapses and dies after attending Varanasi rally,79.24473684210525,True,text_card,reel_text,18116628569226520,122133397479424069,True,True,74,0,0,0,,86,0
 2026-12-21 03:26,INDIA NEWS,Police rescue 53 rare turtles worth ₹5.3 lakh in Varanasi,67.24473684210525,True,text_card,reel_text,18080251130476917,122133399081424069,True,True,71,0,0,0,,84,0
 2026-12-21 05:56,INDIAN CINEMA,Abhishek Bachchan praises Shah Rukh Khan at King event in Dubai,83.47777777777777,True,text_card,reel_text,18132925190482531,122133411891424069,True,True,135,0,0,0,,168,0
 2026-12-21 07:47,INDIAN CINEMA,Vrushakarma crosses ₹73 crore worldwide gross after strong third weekend.,74.475,True,text_card,reel_text,17928855786450984,122133422475424069,True,True,107,0,0,0,,127,0
-2026-12-21 14:06,BREAKING NEWS,Delhi Police file FIR against Sonia Gandhi over 1980 voter roll,97.72727272727272,True,text_card,reel_text,17962212624290318,122133459615424069,True,True,111,0,0,0,,131,0
-2026-12-21 16:26,BREAKING NEWS,ED approaches Kerala Hight Court to seek CBI probe over attack on personnel,93.75,True,text_card,reel_text,18121882322000971,122133477717424069,True,True,92,0,0,0,,107,0
+2026-12-21 14:06,BREAKING NEWS,Delhi Police file FIR against Sonia Gandhi over 1980 voter roll,97.72727272727272,True,text_card,reel_text,17962212624290318,122133459615424069,True,True,113,0,0,0,,134,0
+2026-12-21 16:26,BREAKING NEWS,ED approaches Kerala Hight Court to seek CBI probe over attack on personnel,93.75,True,text_card,reel_text,18121882322000971,122133477717424069,True,True,95,0,0,0,,110,0
 2026-12-21 21:07,BREAKING NEWS,Air India crash report will be made public after 260 people died,98.78181818181818,True,text_card,reel_text,18025291856954604,122133506679424069,True,True,107,0,0,0,,159,0
-2026-12-21 22:16,TAMIL NADU NEWS,‘Vaikunta Ekadasi’ draws huge turnout of devotees at Srirangam temple,72.6,True,text_card,reel_text,17986846928912973,122133515379424069,True,True,61,0,0,0,,73,0
-2026-12-21 22:26,BREAKING NEWS,Nora to record statement in Rs 200-crore Sukesh Chandrasekhar extortion case virtually,93.48333333333333,True,text_card,reel_text,18227044231352810,122133516345424069,True,True,148,0,0,0,,188,0
+2026-12-21 22:16,TAMIL NADU NEWS,‘Vaikunta Ekadasi’ draws huge turnout of devotees at Srirangam temple,72.6,True,text_card,reel_text,17986846928912973,122133515379424069,True,True,63,0,0,0,,75,0
+2026-12-21 22:26,BREAKING NEWS,Nora to record statement in Rs 200-crore Sukesh Chandrasekhar extortion case virtually,93.48333333333333,True,text_card,reel_text,18227044231352810,122133516345424069,True,True,148,0,0,0,,189,0
 2026-12-21 23:26,INDIA NEWS,Allahabad High Court says separated wife must prove grounds for maintenance,66.79090909090908,True,text_card,reel_text,18105445490540564,122133523329424069,True,True,103,0,0,0,,120,0
-2026-12-22 00:06,INDIA NEWS,"Fire erupts at gaming zone in Hyderabad, no casualties reported",61.79772727272727,True,text_card,reel_text,18109634288168951,122133526791424069,True,True,83,0,0,0,,91,0
-2026-12-22 01:16,INDIA NEWS,9 Years After Nagrota Attack,71.1225,True,text_card,reel_text,18173617828490280,122133534435424069,True,True,57,0,0,0,,69,0
-2026-12-22 04:16,INDIA NEWS,"Attackers set Gujarat AAP MLA office on fire, steal computers",76.28863636363636,True,text_card,reel_text,18657534319001349,122133547101424069,True,True,36,0,0,0,,44,0
-2026-12-22 04:26,INDIA NEWS,NIA recovers ammunition in 2021 Lanjhi IED blast case of Jharkhand,67.77291666666667,True,text_card,reel_text,18112703006245504,122133547755424069,True,True,37,0,0,0,,45,0
-2026-12-22 05:36,INDIA NEWS,"No interim safety recommendations yet in AI crash probe, final report awaited: Govt",85.79090909090908,True,text_card,reel_text,18127822231840347,122133554175424069,True,True,18,0,0,0,,24,0
-2026-12-22 06:26,INDIAN CINEMA,'Love Bite' BO day 4: Santhanam's zombie comedy hits Rs. 12.13 cr,61.49166666666667,True,text_card,reel_text,17903974095681177,122133558465424069,True,True,86,0,0,0,,104,0
-2026-12-22 07:06,TAMIL NADU NEWS,Tamil Nadu grants ₹5.3 crore to boost local space-tech startups,60.30833333333334,True,text_card,reel_text,18079999007756494,122133560775424069,True,True,7,0,0,0,,9,0
-2026-12-22 08:06,INDIA NEWS,"New Parliament building cost overshoots original estimate by ₹304 crore, informs govt",84.48333333333333,True,text_card,reel_text,18160587454525737,122133566817424069,True,True,21,0,0,0,,25,0
+2026-12-22 00:06,INDIA NEWS,"Fire erupts at gaming zone in Hyderabad, no casualties reported",61.79772727272727,True,text_card,reel_text,18109634288168951,122133526791424069,True,True,83,0,0,0,,92,0
+2026-12-22 01:16,INDIA NEWS,9 Years After Nagrota Attack,71.1225,True,text_card,reel_text,18173617828490280,122133534435424069,True,True,59,0,0,0,,71,0
+2026-12-22 04:16,INDIA NEWS,"Attackers set Gujarat AAP MLA office on fire, steal computers",76.28863636363636,True,text_card,reel_text,18657534319001349,122133547101424069,True,True,42,0,0,0,,50,0
+2026-12-22 04:26,INDIA NEWS,NIA recovers ammunition in 2021 Lanjhi IED blast case of Jharkhand,67.77291666666667,True,text_card,reel_text,18112703006245504,122133547755424069,True,True,42,0,0,0,,49,0
+2026-12-22 05:36,INDIA NEWS,"No interim safety recommendations yet in AI crash probe, final report awaited: Govt",85.79090909090908,True,text_card,reel_text,18127822231840347,122133554175424069,True,True,24,0,0,0,,31,0
+2026-12-22 06:26,INDIAN CINEMA,'Love Bite' BO day 4: Santhanam's zombie comedy hits Rs. 12.13 cr,61.49166666666667,True,text_card,reel_text,17903974095681177,122133558465424069,True,True,88,0,0,0,,108,0
+2026-12-22 07:06,TAMIL NADU NEWS,Tamil Nadu grants ₹5.3 crore to boost local space-tech startups,60.30833333333334,True,text_card,reel_text,18079999007756494,122133560775424069,True,True,8,0,0,0,,9,0
+2026-12-22 08:06,INDIA NEWS,"New Parliament building cost overshoots original estimate by ₹304 crore, informs govt",84.48333333333333,True,text_card,reel_text,18160587454525737,122133566817424069,True,True,36,0,0,0,,41,0
