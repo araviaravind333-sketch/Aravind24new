@@ -811,7 +811,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-11-20 17:26,INDIAN CINEMA,"EXCLUSIVE: Sanjay Kapoor, Prashant Narayanan",67.35108695652174,True,text_card,reel_text,18113987564161043,122128838937424069,True,True,80,0,0,0,,94,0
 2026-11-20 17:59,INDIA NEWS,Rahul Gandhi says India is a side player in global affairs during University,64.21881720430108,True,text_card,reel_text,18419548657092820,122128843917424069,True,True,111,0,0,0,,141,0
 2026-11-21 02:26,INDIAN CINEMA,Veteran actor Larry Poindexter dies at 66 after car hits him,70.40108695652174,True,text_card,reel_text,18123607363975336,122128902459424069,True,True,119,0,0,0,,149,0
-2026-11-21 02:30,BREAKING NEWS,Builders challenge 1km construction ban around Chennai's Pallikaranai marshland,96,True,text_card,reel_text,18020960594958487,122128902693424069,True,True,83,0,0,0,,129,0
+2026-11-21 02:30,BREAKING NEWS,Builders challenge 1km construction ban around Chennai's Pallikaranai marshland,96,True,text_card,reel_text,18020960594958487,122128902693424069,True,True,83,0,0,0,,131,0
 2026-11-21 05:56,INDIA NEWS,High Court refuses to stay corruption probe against IAS officer,67.26236559139785,True,text_card,reel_text,18131616925645949,122128922619424069,True,True,39,0,0,0,,44,1
 2026-11-21 07:07,INDIA NEWS,PM Modi claims cultural ties can guarantee global peace at summit,67.2247311827957,True,text_card,reel_text,18064783598795772,122128928649424069,True,True,103,0,0,0,,115,0
 2026-11-21 07:26,INDIA NEWS,"Cyclone 'Akvan' weakens into depression; no major damage, flood threat | LIVE",74.2247311827957,True,text_card,reel_text,18121955587785905,122128930371424069,True,True,88,0,0,0,,98,0
@@ -1036,16 +1036,16 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-23 01:37,INDIA NEWS,Home Ministry bars foreigners/OCIs from taking part in anti-government protests,66.7304347826087,True,text_card,reel_text,18362274313169014,122133665091424069,True,True,46,0,0,0,,50,0
 2026-12-23 04:16,INDIA NEWS,'Stop Environmental  Clearance': Vijay Writes To PM Modi On Mekedatu Dam,66.7304347826087,True,text_card,reel_text,18085918790759378,122133678237424069,True,True,43,0,0,0,,54,0
 2026-12-23 06:56,INDIA NEWS,SpiceJet skips Parliament meeting as MPs warn of next airline collapse,86.60357142857143,True,text_card,reel_text,17917715907577401,122133690063424069,True,True,59,0,0,0,,74,0
-2026-12-23 07:06,INDIA NEWS,Nirmala Sitharaman tables three major GST reform bills in Parliament,72.55882352941177,True,text_card,reel_text,18090238070717333,122133690759424069,True,True,44,0,0,0,,48,0
-2026-12-23 07:26,INDIAN CINEMA,"Comedian Kunal Kamra cancels his Mumbai shows, says 'goons have won again'",55.3,True,text_card,reel_text,18123116294088649,122133692391424069,True,True,172,0,0,0,,211,0
+2026-12-23 07:06,INDIA NEWS,Nirmala Sitharaman tables three major GST reform bills in Parliament,72.55882352941177,True,text_card,reel_text,18090238070717333,122133690759424069,True,True,45,0,0,0,,54,0
+2026-12-23 07:26,INDIAN CINEMA,"Comedian Kunal Kamra cancels his Mumbai shows, says 'goons have won again'",55.3,True,text_card,reel_text,18123116294088649,122133692391424069,True,True,174,0,0,0,,213,0
 2026-12-23 07:46,INDIAN CINEMA,Hollywood legend Clint Eastwood passes away at 96,84.30384615384615,True,text_card,reel_text,18139859330507507,122133693855424069,True,True,83,0,0,0,,89,0
 2026-12-23 08:26,TAMIL NADU NEWS,Anti-terror agency raids 13 Tamil Nadu locations over LTTE revival plot,78.20714285714286,True,text_card,reel_text,18122329505009073,122133696537424069,True,True,43,0,0,0,,56,1
 2026-12-23 14:16,INDIA NEWS,"Farmers, Jats, And Charan Singh Legacy: The Signficance Of PM Modi's Hapur Rally",81.57241379310345,True,text_card,reel_text,18122781041094923,122133726381424069,True,True,14,0,0,0,,20,0
 2026-12-23 16:27,BREAKING NEWS,Samay Raina dismisses viral claim of Bollywood actress offering to pay his rent,95.34666666666666,True,text_card,reel_text,18150710179590982,122133737337424069,True,True,110,0,0,0,,128,0
-2026-12-23 21:46,INDIAN CINEMA,'Shobha nahi deta': Raza Murad criticises Naseeruddin Shah over his 'Dhurandhar' remarks,73.20714285714286,True,text_card,reel_text,18026618045959444,122133773505424069,True,True,106,0,0,0,,135,0
-2026-12-23 23:06,INDIA NEWS,Rajya Sabha clears amendments to Anti-Doping Bill,66.47567567567567,True,text_card,reel_text,18146549920623123,122133784701424069,True,True,6,0,0,0,,5,0
+2026-12-23 21:46,INDIAN CINEMA,'Shobha nahi deta': Raza Murad criticises Naseeruddin Shah over his 'Dhurandhar' remarks,73.20714285714286,True,text_card,reel_text,18026618045959444,122133773505424069,True,True,107,0,0,0,,136,0
+2026-12-23 23:06,INDIA NEWS,Rajya Sabha clears amendments to Anti-Doping Bill,66.47567567567567,True,text_card,reel_text,18146549920623123,122133784701424069,True,True,10,0,0,0,,9,0
 2026-12-23 23:46,INDIA NEWS,"Chhattisgarh civic polls record 85.51% turnout, panchayats log 80.87%",59.48918918918919,True,text_card,reel_text,18126567119067345,122133789255424069,True,True,9,0,0,0,,10,0
 2026-12-24 00:06,INDIA NEWS,"GST Bills will reduce compliance costs, further ease of doing business: Sitharaman",66.48918918918919,True,text_card,reel_text,18103095797440812,122133790971424069,True,True,5,0,0,0,,6,0
-2026-12-24 01:10,INDIA NEWS,"Dense Fog, Grounded Flights, Trapped Smog Keep Delhi On Edge",76.48918918918919,True,text_card,reel_text,18001305996023333,122133796839424069,True,True,1,0,0,0,,2,0
-2026-12-24 02:06,INDIAN CINEMA,"Abhishek-Aishwarya twin in black, SRK makes a rare appearance at Anil Kapoor's 70th",89.23666666666666,True,text_card,reel_text,18124684289073784,122133799857424069,True,True,86,0,0,0,,149,0
-2026-12-24 04:17,INDIA NEWS,Teenager dies after two motorbikes collide on highway near Bengaluru,67.6,True,text_card,reel_text,18110241158567712,122133810291424069,True,True,,,,,,,
+2026-12-24 01:10,INDIA NEWS,"Dense Fog, Grounded Flights, Trapped Smog Keep Delhi On Edge",76.48918918918919,True,text_card,reel_text,18001305996023333,122133796839424069,True,True,2,0,0,0,,3,0
+2026-12-24 02:06,INDIAN CINEMA,"Abhishek-Aishwarya twin in black, SRK makes a rare appearance at Anil Kapoor's 70th",89.23666666666666,True,text_card,reel_text,18124684289073784,122133799857424069,True,True,115,0,0,0,,157,0
+2026-12-24 04:17,INDIA NEWS,Teenager dies after two motorbikes collide on highway near Bengaluru,67.6,True,text_card,reel_text,18110241158567712,122133810291424069,True,True,0,0,0,0,,6,0
