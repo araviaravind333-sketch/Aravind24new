@@ -652,7 +652,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-11-09 11:15,INDIA NEWS,RBI denies viral reports claiming new cheque book rules from January,78.99157303370787,False,full_bleed,,18122051912038852,122126928975424069,True,True,6,0,0,0,0,,0
 2026-11-09 12:26,BREAKING NEWS,Record 88 days pass without Parliament formally closing Monsoon session,100.05489130434782,True,full_bleed,reel_overlay,18221088481343519,122126936535424069,True,True,96,0,0,0,,115,0
 2026-11-09 13:25,INDIA NEWS,Police find five bodies near Mysuru in Bengaluru family murder case,72.05489130434782,True,text_card,reel_text,17914197738481776,122126944743424069,True,True,107,0,0,0,,128,1
-2026-11-09 14:36,INDIAN CINEMA,Vivek Oberoi reveals underworld calls forced Bollywood to boycott him,64.47833333333332,True,full_bleed,reel_overlay,18106179686344003,122126963523424069,True,True,675,3,0,0,,862,3
+2026-11-09 14:36,INDIAN CINEMA,Vivek Oberoi reveals underworld calls forced Bollywood to boycott him,64.47833333333332,True,full_bleed,reel_overlay,18106179686344003,122126963523424069,True,True,675,2,0,0,,862,2
 2026-11-09 15:45,TAMIL NADU NEWS,TN Deputy Speaker accused of assaulting man and forcing video denial,77,True,text_card,reel_text,17901807417673893,122126973447424069,True,True,99,0,0,0,,137,0
 2026-11-09 18:45,INDIA NEWS,Delhi pollution monitors go dark on Deepavali night as smog peaks.,63.916304347826085,True,text_card,reel_text,18640853815041218,122126996757424069,True,True,29,0,0,0,,30,0
 2026-11-09 19:26,INDIA NEWS,Karnataka petrol samples contain ethanol blend beyond the mandated limit,71.89505494505494,True,full_bleed,reel_overlay,18119287522999184,122127001353424069,True,True,50,0,0,0,,61,0
@@ -1012,8 +1012,8 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-21 03:26,INDIA NEWS,Police rescue 53 rare turtles worth ₹5.3 lakh in Varanasi,67.24473684210525,True,text_card,reel_text,18080251130476917,122133399081424069,True,True,71,0,0,0,,84,0
 2026-12-21 05:56,INDIAN CINEMA,Abhishek Bachchan praises Shah Rukh Khan at King event in Dubai,83.47777777777777,True,text_card,reel_text,18132925190482531,122133411891424069,True,True,135,0,0,0,,168,0
 2026-12-21 07:47,INDIAN CINEMA,Vrushakarma crosses ₹73 crore worldwide gross after strong third weekend.,74.475,True,text_card,reel_text,17928855786450984,122133422475424069,True,True,109,0,0,0,,131,0
-2026-12-21 14:06,BREAKING NEWS,Delhi Police file FIR against Sonia Gandhi over 1980 voter roll,97.72727272727272,True,text_card,reel_text,17962212624290318,122133459615424069,True,True,114,0,0,0,,135,0
-2026-12-21 16:26,BREAKING NEWS,ED approaches Kerala Hight Court to seek CBI probe over attack on personnel,93.75,True,text_card,reel_text,18121882322000971,122133477717424069,True,True,99,0,0,0,,115,0
+2026-12-21 14:06,BREAKING NEWS,Delhi Police file FIR against Sonia Gandhi over 1980 voter roll,97.72727272727272,True,text_card,reel_text,17962212624290318,122133459615424069,True,True,115,0,0,0,,136,0
+2026-12-21 16:26,BREAKING NEWS,ED approaches Kerala Hight Court to seek CBI probe over attack on personnel,93.75,True,text_card,reel_text,18121882322000971,122133477717424069,True,True,100,0,0,0,,116,0
 2026-12-21 21:07,BREAKING NEWS,Air India crash report will be made public after 260 people died,98.78181818181818,True,text_card,reel_text,18025291856954604,122133506679424069,True,True,108,0,0,0,,161,0
 2026-12-21 22:16,TAMIL NADU NEWS,‘Vaikunta Ekadasi’ draws huge turnout of devotees at Srirangam temple,72.6,True,text_card,reel_text,17986846928912973,122133515379424069,True,True,71,0,0,0,,85,0
 2026-12-21 22:26,BREAKING NEWS,Nora to record statement in Rs 200-crore Sukesh Chandrasekhar extortion case virtually,93.48333333333333,True,text_card,reel_text,18227044231352810,122133516345424069,True,True,150,0,0,0,,191,0
@@ -1025,18 +1025,18 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-22 05:36,INDIA NEWS,"No interim safety recommendations yet in AI crash probe, final report awaited: Govt",85.79090909090908,True,text_card,reel_text,18127822231840347,122133554175424069,True,True,43,0,0,0,,55,0
 2026-12-22 06:26,INDIAN CINEMA,'Love Bite' BO day 4: Santhanam's zombie comedy hits Rs. 12.13 cr,61.49166666666667,True,text_card,reel_text,17903974095681177,122133558465424069,True,True,96,0,0,0,,117,0
 2026-12-22 07:06,TAMIL NADU NEWS,Tamil Nadu grants ₹5.3 crore to boost local space-tech startups,60.30833333333334,True,text_card,reel_text,18079999007756494,122133560775424069,True,True,43,0,0,0,,53,0
-2026-12-22 08:06,INDIA NEWS,"New Parliament building cost overshoots original estimate by ₹304 crore, informs govt",84.48333333333333,True,text_card,reel_text,18160587454525737,122133566817424069,True,True,62,0,0,0,,75,0
+2026-12-22 08:06,INDIA NEWS,"New Parliament building cost overshoots original estimate by ₹304 crore, informs govt",84.48333333333333,True,text_card,reel_text,18160587454525737,122133566817424069,True,True,65,0,0,0,,79,0
 2026-12-22 14:07,INDIAN CINEMA,Dhanush's Thiruparankundram temple visit turns chaotic,68.42307692307692,True,text_card,reel_text,17981507070160282,122133597495424069,True,True,104,0,0,0,,127,0
 2026-12-22 16:26,INDIA NEWS,Leaders ask Rahul Gandhi to avoid blast site during rescue operations,65.57222222222222,True,text_card,reel_text,18137205016774700,122133609657424069,True,True,63,0,0,0,,69,0
-2026-12-22 21:40,INDIA NEWS,Kolkata's Historic Lake Club Ordered To Shut Down Over Fire Safety Violations,73.83095238095238,True,text_card,reel_text,18139263703780097,122133641589424069,True,True,79,0,0,1,,93,1
-2026-12-22 23:06,INDIA NEWS,"Chinakuri mine rescue continues, six bodies handed over to families",73.62321428571428,True,text_card,reel_text,18107333081453011,122133650595424069,True,True,49,0,0,0,,52,0
-2026-12-22 23:24,INDIA NEWS,CCTV shows Delhi bus driver operating vehicle dangerously before crash,88.62321428571428,True,text_card,reel_text,18136211167872934,122133652161424069,True,True,112,0,0,0,,152,0
-2026-12-22 23:27,INDIA NEWS,Indian Navy gets indigenous Shakti electronic warfare systems from BEL,66.62321428571428,True,text_card,reel_text,18129264112995751,122133652563424069,True,True,66,1,0,0,,87,1
-2026-12-23 00:07,INDIA NEWS,CBI books senior SEBI officer in major corporate bribery probe,72.57241379310345,True,text_card,reel_text,18125406734004988,122133656115424069,True,True,33,0,0,0,,40,0
-2026-12-23 01:37,INDIA NEWS,Home Ministry bars foreigners/OCIs from taking part in anti-government protests,66.7304347826087,True,text_card,reel_text,18362274313169014,122133665091424069,True,True,33,0,0,0,,35,0
+2026-12-22 21:40,INDIA NEWS,Kolkata's Historic Lake Club Ordered To Shut Down Over Fire Safety Violations,73.83095238095238,True,text_card,reel_text,18139263703780097,122133641589424069,True,True,81,0,0,1,,99,1
+2026-12-22 23:06,INDIA NEWS,"Chinakuri mine rescue continues, six bodies handed over to families",73.62321428571428,True,text_card,reel_text,18107333081453011,122133650595424069,True,True,52,0,0,0,,54,0
+2026-12-22 23:24,INDIA NEWS,CCTV shows Delhi bus driver operating vehicle dangerously before crash,88.62321428571428,True,text_card,reel_text,18136211167872934,122133652161424069,True,True,113,0,0,0,,152,0
+2026-12-22 23:27,INDIA NEWS,Indian Navy gets indigenous Shakti electronic warfare systems from BEL,66.62321428571428,True,text_card,reel_text,18129264112995751,122133652563424069,True,True,69,1,0,0,,95,1
+2026-12-23 00:07,INDIA NEWS,CBI books senior SEBI officer in major corporate bribery probe,72.57241379310345,True,text_card,reel_text,18125406734004988,122133656115424069,True,True,36,0,0,0,,44,0
+2026-12-23 01:37,INDIA NEWS,Home Ministry bars foreigners/OCIs from taking part in anti-government protests,66.7304347826087,True,text_card,reel_text,18362274313169014,122133665091424069,True,True,37,0,0,0,,39,0
 2026-12-23 04:16,INDIA NEWS,'Stop Environmental  Clearance': Vijay Writes To PM Modi On Mekedatu Dam,66.7304347826087,True,text_card,reel_text,18085918790759378,122133678237424069,True,True,0,0,0,0,,0,0
-2026-12-23 06:56,INDIA NEWS,SpiceJet skips Parliament meeting as MPs warn of next airline collapse,86.60357142857143,True,text_card,reel_text,17917715907577401,122133690063424069,True,True,0,0,0,0,,0,0
-2026-12-23 07:06,INDIA NEWS,Nirmala Sitharaman tables three major GST reform bills in Parliament,72.55882352941177,True,text_card,reel_text,18090238070717333,122133690759424069,True,True,0,0,0,0,,0,0
-2026-12-23 07:26,INDIAN CINEMA,"Comedian Kunal Kamra cancels his Mumbai shows, says 'goons have won again'",55.3,True,text_card,reel_text,18123116294088649,122133692391424069,True,True,0,0,0,0,,0,0
-2026-12-23 07:46,INDIAN CINEMA,Hollywood legend Clint Eastwood passes away at 96,84.30384615384615,True,text_card,reel_text,18139859330507507,122133693855424069,True,True,,,,,,,
-2026-12-23 08:26,TAMIL NADU NEWS,Anti-terror agency raids 13 Tamil Nadu locations over LTTE revival plot,78.20714285714286,True,text_card,reel_text,18122329505009073,122133696537424069,True,True,,,,,,,
+2026-12-23 06:56,INDIA NEWS,SpiceJet skips Parliament meeting as MPs warn of next airline collapse,86.60357142857143,True,text_card,reel_text,17917715907577401,122133690063424069,True,True,15,0,0,0,,16,0
+2026-12-23 07:06,INDIA NEWS,Nirmala Sitharaman tables three major GST reform bills in Parliament,72.55882352941177,True,text_card,reel_text,18090238070717333,122133690759424069,True,True,14,0,0,0,,18,0
+2026-12-23 07:26,INDIAN CINEMA,"Comedian Kunal Kamra cancels his Mumbai shows, says 'goons have won again'",55.3,True,text_card,reel_text,18123116294088649,122133692391424069,True,True,131,0,0,0,,159,0
+2026-12-23 07:46,INDIAN CINEMA,Hollywood legend Clint Eastwood passes away at 96,84.30384615384615,True,text_card,reel_text,18139859330507507,122133693855424069,True,True,70,0,0,0,,75,0
+2026-12-23 08:26,TAMIL NADU NEWS,Anti-terror agency raids 13 Tamil Nadu locations over LTTE revival plot,78.20714285714286,True,text_card,reel_text,18122329505009073,122133696537424069,True,True,7,0,0,0,,9,0
