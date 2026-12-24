@@ -975,7 +975,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-15 10:59,INDIAN CINEMA,Singer James Taylor's USD 3.7 mn Massachusetts estate reduces,69.64545454545454,True,text_card,reel_text,17970087171232576,122132591721424069,True,True,22,0,0,0,,27,0
 2026-12-15 17:25,BREAKING NEWS,Tamil Nadu Assembly demands Lok Sabha seats remain frozen at 543,114,True,text_card,reel_text,17916983688586545,122132634609424069,True,True,42,0,0,0,,60,0
 2026-12-16 06:59,BREAKING NEWS,BIG shake-up in the 2027 release calendar – Varanasi postponed,96.78999999999999,True,text_card,reel_text,17915668581310857,122132707671424069,True,True,109,0,0,0,,136,0
-2026-12-16 11:17,INDIAN CINEMA,Kajol reveals daughter Nysa has no interest in Bollywood acting,68.22857142857143,True,text_card,reel_text,18173319928471748,122132727657424069,True,True,155,1,0,0,,191,1
+2026-12-16 11:17,INDIAN CINEMA,Kajol reveals daughter Nysa has no interest in Bollywood acting,68.22857142857143,True,text_card,reel_text,18173319928471748,122132727657424069,True,True,156,1,0,0,,192,1
 2026-12-16 22:25,BREAKING NEWS,Congress leader Kamal Kishore shot dead by gunmen in Chandigarh,91.57380952380953,True,text_card,reel_text,18106233500069584,122132806983424069,True,True,98,0,0,0,,127,0
 2026-12-17 03:01,INDIA NEWS,Ajit Doval's Deputy Pavan Kapoor To Succeed Vikram Misri As Foreign Secretary,71.56585365853658,True,text_card,reel_text,18121734683005500,122132829249424069,True,True,104,0,0,0,,121,0
 2026-12-17 04:52,BREAKING NEWS,44 miners remain trapped after blast in West Bengal coal mine,107.57380952380953,True,text_card,reel_text,18167415028509863,122132837637424069,True,True,52,0,0,0,,67,0
@@ -1049,16 +1049,16 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-24 01:10,INDIA NEWS,"Dense Fog, Grounded Flights, Trapped Smog Keep Delhi On Edge",76.48918918918919,True,text_card,reel_text,18001305996023333,122133796839424069,True,True,11,0,0,0,,12,0
 2026-12-24 02:06,INDIAN CINEMA,"Abhishek-Aishwarya twin in black, SRK makes a rare appearance at Anil Kapoor's 70th",89.23666666666666,True,text_card,reel_text,18124684289073784,122133799857424069,True,True,120,0,0,0,,163,0
 2026-12-24 04:17,INDIA NEWS,Teenager dies after two motorbikes collide on highway near Bengaluru,67.6,True,text_card,reel_text,18110241158567712,122133810291424069,True,True,99,0,0,0,,126,0
-2026-12-24 06:56,INDIA NEWS,ISRO masters vital rocket engine technology once denied by the US.,66.53529411764706,True,text_card,reel_text,18124950980599779,122133821409424069,True,True,49,0,0,0,,61,0
+2026-12-24 06:56,INDIA NEWS,ISRO masters vital rocket engine technology once denied by the US.,66.53529411764706,True,text_card,reel_text,18124950980599779,122133821409424069,True,True,50,0,0,0,,62,0
 2026-12-24 07:06,INDIA NEWS,Hero Flydubai pilot meets PM Modi after recovering from hospital,66.13214285714285,True,text_card,reel_text,18674213086058256,122133822309424069,True,True,28,0,0,0,,32,0
 2026-12-24 07:26,TAMIL NADU NEWS,TNIE Impact: School education dept releases Rs 12.50 crore sports fund,59.9625,True,text_card,reel_text,18143493922729504,122133823701424069,True,True,33,0,0,0,,38,0
-2026-12-24 07:46,TAMIL NADU NEWS,"70 OBC MPs to meet PM Modi over quota cap, caste census",72.9625,True,text_card,reel_text,17983961103157700,122133825183424069,True,True,42,0,0,0,,51,0
+2026-12-24 07:46,TAMIL NADU NEWS,"70 OBC MPs to meet PM Modi over quota cap, caste census",72.9625,True,text_card,reel_text,17983961103157700,122133825183424069,True,True,43,0,0,0,,52,0
 2026-12-24 08:35,INDIAN CINEMA,SRK fans flood Mumbai theatre to celebrate King release,68.35,True,text_card,reel_text,18125380025058438,122133828387424069,True,True,107,1,0,0,,123,1
-2026-12-24 14:16,INDIAN CINEMA,YouTuber Ranveer Allahbadia gets engaged under Northern Lights in Finland.,63.3,True,text_card,reel_text,18125591021467703,122133854229424069,True,True,75,0,0,0,,105,0
-2026-12-24 16:46,INDIA NEWS,Supreme Court slams false reports on Chief Justice's Tirupati temple visit,78.12209302325581,True,text_card,reel_text,17874025839677991,122133869175424069,True,True,60,0,0,0,,69,0
-2026-12-24 21:46,INDIA NEWS,Circumstances are biggest villain: Akhilesh softens stand on Rahul's 'Gaddar' remark,83.16136363636363,True,text_card,reel_text,18482491264142459,122133903141424069,True,True,55,0,0,0,,69,0
-2026-12-24 23:07,BREAKING NEWS,Lok Sabha passes bills removing GST officers' power to arrest,93.16136363636363,True,text_card,reel_text,18121999691168393,122133910707424069,True,True,46,0,0,0,,55,0
-2026-12-24 23:10,BREAKING NEWS,Lok Sabha clears GST bills ending arrest powers of tax officers,93.16136363636363,True,text_card,reel_text,17981504325171984,122133911109424069,True,True,49,0,0,0,,60,0
-2026-12-25 00:07,INDIA NEWS,Actor Anupam Kher hits back at Congress over Rahul Gandhi remarks,71.14111111111112,True,text_card,reel_text,18105204842431860,122133915789424069,True,True,60,0,0,0,,70,0
-2026-12-25 02:34,INDIAN CINEMA,Hollywood legend Clint Eastwood dies after seven decades in cinema.,85.32333333333334,True,text_card,reel_text,18219885421362980,122133925953424069,True,True,8,0,0,0,,13,0
-2026-12-25 02:46,INDIA NEWS,Police arrest key suspect in major fake receipt quarry scam,57.16195652173913,True,text_card,reel_text,17931486075444529,122133926691424069,True,True,0,0,0,0,,2,0
+2026-12-24 14:16,INDIAN CINEMA,YouTuber Ranveer Allahbadia gets engaged under Northern Lights in Finland.,63.3,True,text_card,reel_text,18125591021467703,122133854229424069,True,True,75,0,0,0,,106,0
+2026-12-24 16:46,INDIA NEWS,Supreme Court slams false reports on Chief Justice's Tirupati temple visit,78.12209302325581,True,text_card,reel_text,17874025839677991,122133869175424069,True,True,61,0,0,0,,69,0
+2026-12-24 21:46,INDIA NEWS,Circumstances are biggest villain: Akhilesh softens stand on Rahul's 'Gaddar' remark,83.16136363636363,True,text_card,reel_text,18482491264142459,122133903141424069,True,True,55,0,0,0,,70,0
+2026-12-24 23:07,BREAKING NEWS,Lok Sabha passes bills removing GST officers' power to arrest,93.16136363636363,True,text_card,reel_text,18121999691168393,122133910707424069,True,True,51,0,0,0,,64,0
+2026-12-24 23:10,BREAKING NEWS,Lok Sabha clears GST bills ending arrest powers of tax officers,93.16136363636363,True,text_card,reel_text,17981504325171984,122133911109424069,True,True,62,0,0,0,,78,0
+2026-12-25 00:07,INDIA NEWS,Actor Anupam Kher hits back at Congress over Rahul Gandhi remarks,71.14111111111112,True,text_card,reel_text,18105204842431860,122133915789424069,True,True,63,0,0,0,,74,0
+2026-12-25 02:34,INDIAN CINEMA,Hollywood legend Clint Eastwood dies after seven decades in cinema.,85.32333333333334,True,text_card,reel_text,18219885421362980,122133925953424069,True,True,13,0,0,0,,13,0
+2026-12-25 02:46,INDIA NEWS,Police arrest key suspect in major fake receipt quarry scam,57.16195652173913,True,text_card,reel_text,17931486075444529,122133926691424069,True,True,8,0,0,0,,10,0
