@@ -587,7 +587,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-11-04 18:05,BREAKING NEWS,"SC Notice to Centre, EC on Plea Challenging Immunity To Election Commission Chiefs",94.04939759036145,True,full_bleed,reel_overlay,18126099007867878,122126129067424069,True,True,103,0,0,0,,121,0
 2026-11-04 19:06,INDIA NEWS,Rahul Gandhi invokes Sidhu Moosewala murder in Punjab election campaign,69.01890243902439,True,text_card,reel_text,17914995429501277,122126138973424069,True,True,106,0,0,0,,126,0
 2026-11-04 20:26,INDIA NEWS,"Over 2,000 power workers deploy in Andhra after severe cyclone damage",80.01585365853659,True,text_card,reel_text,18136231711673638,122126148369424069,True,True,80,0,0,0,,92,0
-2026-11-04 21:26,INDIA NEWS,Bengaluru road work turns key commuter stretch into accident hazard.,62.026250000000005,True,text_card,reel_text,18119344820081266,122126155551424069,True,True,89,0,0,0,,109,0
+2026-11-04 21:26,INDIA NEWS,Bengaluru road work turns key commuter stretch into accident hazard.,62.026250000000005,True,text_card,reel_text,18119344820081266,122126155551424069,True,True,89,0,0,0,,114,0
 2026-11-04 22:35,INDIA NEWS,Supreme Court clears tax probe into former Chief Justice's sons,75,False,full_bleed,,18212532469368148,122126162457424069,True,True,4,0,0,0,0,,0
 2026-11-05 00:11,INDIA NEWS,Nine rescue workers go missing as boats capsize in Telangana flood,73.97592592592594,True,text_card,reel_text,18144104284609192,122126173653424069,True,True,97,0,0,0,,109,0
 2026-11-05 00:25,BREAKING NEWS,Supreme Court mandates mental health reports before issuing death sentences,90.97592592592594,True,text_card,reel_text,18099420395425156,122126175357424069,True,True,69,0,0,0,,76,0
@@ -1085,7 +1085,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-26 14:16,INDIA NEWS,Eight workers die in Meghalaya rat-hole coal mine explosion,82.24361702127659,True,text_card,reel_text,18421391464092400,122134119843424069,True,True,51,0,0,0,,65,0
 2026-12-26 16:46,INDIA NEWS,"Speeding bus rams police outpost near Delhi temple, injuring four",61.355357142857144,True,text_card,reel_text,18004185650824057,122134136685424069,True,True,66,0,0,0,,71,0
 2026-12-26 22:06,BREAKING NEWS,Gunmen open fire outside popular eateries near Delhi's Jama Masjid,91.41315789473684,True,text_card,reel_text,18128966549514563,122134170117424069,True,True,39,0,0,0,,51,0
-2026-12-26 23:26,INDIA NEWS,"PM Modi signs three major trade deals in eight days, says Shah.",84.41315789473684,True,text_card,reel_text,18115550954302340,122134175919424069,True,True,21,0,0,0,,24,0
-2026-12-27 00:36,INDIA NEWS,Practice Positive Politics: PM Modi To BJP Workers Ahead Of Polls Season,66.18299999999999,True,text_card,reel_text,18460799014124586,122134181457424069,True,True,4,0,0,0,,8,0
-2026-12-27 02:16,INDIAN CINEMA,King earns Rs 188 crore worldwide in just two days.,74.3409090909091,True,text_card,reel_text,18042425900904295,122134188861424069,True,True,3,0,0,0,,6,0
-2026-12-27 02:46,INDIA NEWS,Father and daughter drown in Wayanad river during family trip,61.432758620689654,True,text_card,reel_text,18110007479371375,122134191039424069,True,True,0,0,0,0,,15,0
+2026-12-26 23:26,INDIA NEWS,"PM Modi signs three major trade deals in eight days, says Shah.",84.41315789473684,True,text_card,reel_text,18115550954302340,122134175919424069,True,True,23,0,0,0,,24,0
+2026-12-27 00:36,INDIA NEWS,Practice Positive Politics: PM Modi To BJP Workers Ahead Of Polls Season,66.18299999999999,True,text_card,reel_text,18460799014124586,122134181457424069,True,True,5,0,0,0,,8,0
+2026-12-27 02:16,INDIAN CINEMA,King earns Rs 188 crore worldwide in just two days.,74.3409090909091,True,text_card,reel_text,18042425900904295,122134188861424069,True,True,5,0,0,0,,6,0
+2026-12-27 02:46,INDIA NEWS,Father and daughter drown in Wayanad river during family trip,61.432758620689654,True,text_card,reel_text,18110007479371375,122134191039424069,True,True,12,0,0,0,,25,0
