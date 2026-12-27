@@ -542,7 +542,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-11-01 12:06,BREAKING NEWS,Delhi to Agra bullet train cuts travel time to 59 minutes.,92,False,full_bleed,,18485155591115348,122125581363424069,True,True,5,0,0,0,0,,0
 2026-11-01 13:26,BREAKING NEWS,Six Indians stranded near remote Nepal lake await urgent helicopter rescue,99,True,text_card,reel_text,18110190926210193,122125589901424069,True,True,104,0,0,0,,122,1
 2026-11-01 14:46,INDIA NEWS,Telangana CM compares PM Modi to Ravana in sharp political attack,71,False,full_bleed,,17876978778584718,122125598133424069,True,True,7,0,0,0,0,,0
-2026-11-01 17:26,INDIAN CINEMA,Leaked videos reveal actor Nani plays chef and outlaw,74,True,text_card,reel_text,18116449784329380,122125614705424069,True,True,699,4,0,0,,1106,5
+2026-11-01 17:26,INDIAN CINEMA,Leaked videos reveal actor Nani plays chef and outlaw,74,True,text_card,reel_text,18116449784329380,122125614705424069,True,True,699,4,0,0,,1107,5
 2026-11-01 18:26,INDIA NEWS,Mamata Banerjee slams central exercise as special relief for the BJP,68,True,text_card,reel_text,17918631369464596,122125622475424069,True,True,68,0,0,0,,84,0
 2026-11-01 20:06,INDIA NEWS,Andhra civic polls spark 275 cases as Jagan demands repoll over clashes,76,True,text_card,reel_text,18132190736306383,122125633389424069,True,True,23,0,0,0,,36,0
 2026-11-01 20:26,INDIAN CINEMA,Ramayana pre-sales cross Rs 36 crore but lag behind Yash's Toxic.,85,True,text_card,reel_text,18218987716353619,122125636533424069,True,True,123,0,0,0,,150,0
@@ -1036,7 +1036,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-23 01:37,INDIA NEWS,Home Ministry bars foreigners/OCIs from taking part in anti-government protests,66.7304347826087,True,text_card,reel_text,18362274313169014,122133665091424069,True,True,46,0,0,0,,50,0
 2026-12-23 04:16,INDIA NEWS,'Stop Environmental  Clearance': Vijay Writes To PM Modi On Mekedatu Dam,66.7304347826087,True,text_card,reel_text,18085918790759378,122133678237424069,True,True,43,0,0,0,,54,0
 2026-12-23 06:56,INDIA NEWS,SpiceJet skips Parliament meeting as MPs warn of next airline collapse,86.60357142857143,True,text_card,reel_text,17917715907577401,122133690063424069,True,True,61,0,0,0,,77,0
-2026-12-23 07:06,INDIA NEWS,Nirmala Sitharaman tables three major GST reform bills in Parliament,72.55882352941177,True,text_card,reel_text,18090238070717333,122133690759424069,True,True,45,0,0,0,,54,0
+2026-12-23 07:06,INDIA NEWS,Nirmala Sitharaman tables three major GST reform bills in Parliament,72.55882352941177,True,text_card,reel_text,18090238070717333,122133690759424069,True,True,46,0,0,0,,56,0
 2026-12-23 07:26,INDIAN CINEMA,"Comedian Kunal Kamra cancels his Mumbai shows, says 'goons have won again'",55.3,True,text_card,reel_text,18123116294088649,122133692391424069,True,True,174,0,0,0,,213,0
 2026-12-23 07:46,INDIAN CINEMA,Hollywood legend Clint Eastwood passes away at 96,84.30384615384615,True,text_card,reel_text,18139859330507507,122133693855424069,True,True,83,0,0,0,,90,0
 2026-12-23 08:26,TAMIL NADU NEWS,Anti-terror agency raids 13 Tamil Nadu locations over LTTE revival plot,78.20714285714286,True,text_card,reel_text,18122329505009073,122133696537424069,True,True,45,0,0,0,,59,1
@@ -1082,17 +1082,17 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-26 08:06,INDIAN CINEMA,Mohanlal gives himself real goosebumps on set without using CGI,55.34318181818182,True,text_card,reel_text,18109403441020510,122134085967424069,True,True,114,0,0,0,,140,0
 2026-12-26 08:46,INDIA NEWS,Four tourists die as massive boulder crushes cab in Jammu Kashmir,74.22962962962963,True,text_card,reel_text,18101376668405100,122134089771424069,True,True,106,0,0,0,,130,0
 2026-12-26 09:56,INDIAN CINEMA,Shah Rukh Khan fight scene during Durga Puja sparks online debate,87.25454545454545,True,text_card,reel_text,18024472997977730,122134096389424069,True,True,106,0,0,0,,154,0
-2026-12-26 14:16,INDIA NEWS,Eight workers die in Meghalaya rat-hole coal mine explosion,82.24361702127659,True,text_card,reel_text,18421391464092400,122134119843424069,True,True,57,0,0,0,,70,0
-2026-12-26 16:46,INDIA NEWS,"Speeding bus rams police outpost near Delhi temple, injuring four",61.355357142857144,True,text_card,reel_text,18004185650824057,122134136685424069,True,True,69,0,0,0,,74,0
-2026-12-26 22:06,BREAKING NEWS,Gunmen open fire outside popular eateries near Delhi's Jama Masjid,91.41315789473684,True,text_card,reel_text,18128966549514563,122134170117424069,True,True,67,0,0,0,,89,0
-2026-12-26 23:26,INDIA NEWS,"PM Modi signs three major trade deals in eight days, says Shah.",84.41315789473684,True,text_card,reel_text,18115550954302340,122134175919424069,True,True,39,0,0,0,,40,0
-2026-12-27 00:36,INDIA NEWS,Practice Positive Politics: PM Modi To BJP Workers Ahead Of Polls Season,66.18299999999999,True,text_card,reel_text,18460799014124586,122134181457424069,True,True,19,0,0,0,,22,0
-2026-12-27 02:16,INDIAN CINEMA,King earns Rs 188 crore worldwide in just two days.,74.3409090909091,True,text_card,reel_text,18042425900904295,122134188861424069,True,True,73,0,0,0,,93,0
-2026-12-27 02:46,INDIA NEWS,Father and daughter drown in Wayanad river during family trip,61.432758620689654,True,text_card,reel_text,18110007479371375,122134191039424069,True,True,105,0,0,0,,148,0
-2026-12-27 03:56,INDIAN CINEMA,'I practiced all my romantic scenes with my sister-in-law': Kamal Haasan,68.3409090909091,True,text_card,reel_text,18022244141973562,122134196817424069,True,True,798,0,0,0,,1182,0
-2026-12-27 05:36,INDIA NEWS,"Two dead, 19 rescued following avalanche in Ladakh",82.31428571428572,True,text_card,reel_text,18003889089101569,122134204293424069,True,True,56,0,0,0,,65,0
-2026-12-27 07:26,INDIAN CINEMA,Kamal on why he and Rajinikanth avoided acting together,68.11346153846154,True,text_card,reel_text,17984368088916874,122134212933424069,True,True,995,1,0,0,,1298,1
-2026-12-27 08:06,TAMIL NADU NEWS,Tamil Nadu sanctions Rs 10 crore fund for deep-tech startups.,59.24090909090909,True,text_card,reel_text,18119307320143276,122134215555424069,True,True,4,0,0,0,,8,0
-2026-12-27 09:16,INDIA NEWS,Rs 25 lakh for SRK's head,72.45263157894738,True,text_card,reel_text,18125442577999182,122134220445424069,True,True,14,0,0,0,,25,0
-2026-12-27 10:16,INDIA NEWS,Jailed MP Amritpal Singh Gets Parole To Attend Parliament For The First Time,66.45263157894738,True,text_card,reel_text,18652426510026206,122134224729424069,True,True,24,0,0,0,,42,0
-2026-12-27 11:27,INDIA NEWS,"Four died, one injured in Belagavi road accident on NH-48",67.4311475409836,True,text_card,reel_text,18108724478392562,122134232655424069,True,True,0,0,0,0,,0,0
+2026-12-26 14:16,INDIA NEWS,Eight workers die in Meghalaya rat-hole coal mine explosion,82.24361702127659,True,text_card,reel_text,18421391464092400,122134119843424069,True,True,58,0,0,0,,71,0
+2026-12-26 16:46,INDIA NEWS,"Speeding bus rams police outpost near Delhi temple, injuring four",61.355357142857144,True,text_card,reel_text,18004185650824057,122134136685424069,True,True,70,0,0,0,,75,0
+2026-12-26 22:06,BREAKING NEWS,Gunmen open fire outside popular eateries near Delhi's Jama Masjid,91.41315789473684,True,text_card,reel_text,18128966549514563,122134170117424069,True,True,75,0,0,0,,100,0
+2026-12-26 23:26,INDIA NEWS,"PM Modi signs three major trade deals in eight days, says Shah.",84.41315789473684,True,text_card,reel_text,18115550954302340,122134175919424069,True,True,41,0,0,0,,43,0
+2026-12-27 00:36,INDIA NEWS,Practice Positive Politics: PM Modi To BJP Workers Ahead Of Polls Season,66.18299999999999,True,text_card,reel_text,18460799014124586,122134181457424069,True,True,20,0,0,0,,23,0
+2026-12-27 02:16,INDIAN CINEMA,King earns Rs 188 crore worldwide in just two days.,74.3409090909091,True,text_card,reel_text,18042425900904295,122134188861424069,True,True,80,0,0,0,,103,0
+2026-12-27 02:46,INDIA NEWS,Father and daughter drown in Wayanad river during family trip,61.432758620689654,True,text_card,reel_text,18110007479371375,122134191039424069,True,True,107,0,0,0,,148,0
+2026-12-27 03:56,INDIAN CINEMA,'I practiced all my romantic scenes with my sister-in-law': Kamal Haasan,68.3409090909091,True,text_card,reel_text,18022244141973562,122134196817424069,True,True,804,0,0,0,,1196,0
+2026-12-27 05:36,INDIA NEWS,"Two dead, 19 rescued following avalanche in Ladakh",82.31428571428572,True,text_card,reel_text,18003889089101569,122134204293424069,True,True,58,0,0,0,,68,0
+2026-12-27 07:26,INDIAN CINEMA,Kamal on why he and Rajinikanth avoided acting together,68.11346153846154,True,text_card,reel_text,17984368088916874,122134212933424069,True,True,1003,1,0,0,,1310,1
+2026-12-27 08:06,TAMIL NADU NEWS,Tamil Nadu sanctions Rs 10 crore fund for deep-tech startups.,59.24090909090909,True,text_card,reel_text,18119307320143276,122134215555424069,True,True,8,0,0,0,,12,0
+2026-12-27 09:16,INDIA NEWS,Rs 25 lakh for SRK's head,72.45263157894738,True,text_card,reel_text,18125442577999182,122134220445424069,True,True,69,0,0,0,,128,0
+2026-12-27 10:16,INDIA NEWS,Jailed MP Amritpal Singh Gets Parole To Attend Parliament For The First Time,66.45263157894738,True,text_card,reel_text,18652426510026206,122134224729424069,True,True,69,0,0,0,,97,0
+2026-12-27 11:27,INDIA NEWS,"Four died, one injured in Belagavi road accident on NH-48",67.4311475409836,True,text_card,reel_text,18108724478392562,122134232655424069,True,True,19,0,0,0,,29,0
