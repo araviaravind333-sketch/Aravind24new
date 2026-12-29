@@ -542,7 +542,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-11-01 12:06,BREAKING NEWS,Delhi to Agra bullet train cuts travel time to 59 minutes.,92,False,full_bleed,,18485155591115348,122125581363424069,True,True,5,0,0,0,0,,0
 2026-11-01 13:26,BREAKING NEWS,Six Indians stranded near remote Nepal lake await urgent helicopter rescue,99,True,text_card,reel_text,18110190926210193,122125589901424069,True,True,104,0,0,0,,122,1
 2026-11-01 14:46,INDIA NEWS,Telangana CM compares PM Modi to Ravana in sharp political attack,71,False,full_bleed,,17876978778584718,122125598133424069,True,True,7,0,0,0,0,,0
-2026-11-01 17:26,INDIAN CINEMA,Leaked videos reveal actor Nani plays chef and outlaw,74,True,text_card,reel_text,18116449784329380,122125614705424069,True,True,700,4,0,0,,1111,5
+2026-11-01 17:26,INDIAN CINEMA,Leaked videos reveal actor Nani plays chef and outlaw,74,True,text_card,reel_text,18116449784329380,122125614705424069,True,True,700,4,0,0,,1112,5
 2026-11-01 18:26,INDIA NEWS,Mamata Banerjee slams central exercise as special relief for the BJP,68,True,text_card,reel_text,17918631369464596,122125622475424069,True,True,68,0,0,0,,84,0
 2026-11-01 20:06,INDIA NEWS,Andhra civic polls spark 275 cases as Jagan demands repoll over clashes,76,True,text_card,reel_text,18132190736306383,122125633389424069,True,True,23,0,0,0,,36,0
 2026-11-01 20:26,INDIAN CINEMA,Ramayana pre-sales cross Rs 36 crore but lag behind Yash's Toxic.,85,True,text_card,reel_text,18218987716353619,122125636533424069,True,True,123,0,0,0,,150,0
@@ -1099,7 +1099,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-27 14:26,INDIA NEWS,Wrong-side driving jumps 129% as Hyderabad police record 87 lakh cases,59.41484375,True,text_card,reel_text,18185197519452069,122134246575424069,True,True,92,0,0,0,,106,0
 2026-12-27 17:06,INDIA NEWS,Lok Sabha to discuss dignity and inclusive development of tribals under Rule 193,72.48846153846154,True,text_card,reel_text,18001341465050629,122134260225424069,True,True,24,0,0,0,,27,0
 2026-12-27 22:06,INDIA NEWS,Congress petitions Chief Justice over Madras High Court judge reservation remarks,66.49621212121212,True,text_card,reel_text,18364215691175354,122134292499424069,True,True,75,0,0,0,,90,0
-2026-12-27 23:26,BREAKING NEWS,RTI activist shot dead in Delhi over fight against illegal buildings,91.49621212121212,True,text_card,reel_text,18105311951423169,122134301013424069,True,True,110,0,0,0,,137,0
+2026-12-27 23:26,BREAKING NEWS,RTI activist shot dead in Delhi over fight against illegal buildings,91.49621212121212,True,text_card,reel_text,18105311951423169,122134301013424069,True,True,112,0,0,0,,140,0
 2026-12-28 00:46,INDIA NEWS,Sabarimala board chief collapses and dies following review meeting,73.47014925373134,True,text_card,reel_text,18364364269218491,122134308009424069,True,True,107,0,0,0,,179,0
 2026-12-28 02:56,INDIAN CINEMA,Superstar Salman Khan started his career earning just 75 rupees,87.23333333333333,True,text_card,reel_text,18086684414369321,122134317867424069,True,True,98,0,0,0,,119,0
 2026-12-28 03:26,BREAKING NEWS,Marvel tops US box office with massive 118 million dollar opening,97.55714285714285,True,text_card,reel_text,17917373187598010,122134319205424069,True,True,97,0,0,0,,122,0
@@ -1114,15 +1114,15 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-28 17:06,INDIA NEWS,Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory burden,66.50753424657535,True,text_card,reel_text,18179372566454480,122134385055424069,True,True,42,0,0,0,,54,0
 2026-12-28 22:07,BREAKING NEWS,Us military strikes Havana port as Lok Sabha debates tribal rights,96.56438356164384,True,text_card,reel_text,18424925368094375,122134416753424069,True,True,60,0,0,0,,69,0
 2026-12-28 23:30,INDIA NEWS,Festive celebrations and holiday travellers gather across India as 2026 ends,72.56438356164384,True,text_card,reel_text,18007780227009857,122134423935424069,True,True,34,0,0,0,,42,0
-2026-12-29 01:16,INDIA NEWS,Police rescue 15 tourists trapped in snow after tree falls,67.44485294117646,True,text_card,reel_text,18143100184645873,122134432083424069,True,True,64,0,0,0,,75,0
-2026-12-29 02:56,INDIAN CINEMA,Stampede kills 21 fans outside concert stadium before show,72.55714285714285,True,text_card,reel_text,17960682828032565,122134443075424069,True,True,61,0,0,0,,77,0
+2026-12-29 01:16,INDIA NEWS,Police rescue 15 tourists trapped in snow after tree falls,67.44485294117646,True,text_card,reel_text,18143100184645873,122134432083424069,True,True,67,0,0,0,,78,0
+2026-12-29 02:56,INDIAN CINEMA,Stampede kills 21 fans outside concert stadium before show,72.55714285714285,True,text_card,reel_text,17960682828032565,122134443075424069,True,True,65,0,0,0,,79,0
 2026-12-29 03:26,INDIA NEWS,Minister challenges Rahul Gandhi to reveal caste over tribal remark,61.58424657534246,True,text_card,reel_text,18133815994855784,122134445271424069,True,True,21,0,0,0,,26,0
-2026-12-29 04:56,INDIAN CINEMA,Salman Khan gets emotional while greeting fans - WATCH,71.31206896551724,True,text_card,reel_text,18478861186190978,122134453083424069,True,True,490,11,0,0,,664,11
-2026-12-29 06:38,INDIAN CINEMA,Mohanlal's Athimanoharam hits Rs 73 crore worldwide in four days,64.32931034482759,True,text_card,reel_text,17950874055389334,122134459623424069,True,True,93,1,0,0,,114,1
-2026-12-29 07:40,INDIA NEWS,"Jal, jungle, zameen: How tribal rights will be a flashpoint in Parliament today",66.55289855072463,True,text_card,reel_text,18404370469165687,122134466019424069,True,True,20,0,0,0,,26,0
+2026-12-29 04:56,INDIAN CINEMA,Salman Khan gets emotional while greeting fans - WATCH,71.31206896551724,True,text_card,reel_text,18478861186190978,122134453083424069,True,True,493,12,0,0,,666,12
+2026-12-29 06:38,INDIAN CINEMA,Mohanlal's Athimanoharam hits Rs 73 crore worldwide in four days,64.32931034482759,True,text_card,reel_text,17950874055389334,122134459623424069,True,True,94,1,0,0,,116,1
+2026-12-29 07:40,INDIA NEWS,"Jal, jungle, zameen: How tribal rights will be a flashpoint in Parliament today",66.55289855072463,True,text_card,reel_text,18404370469165687,122134466019424069,True,True,21,0,0,0,,27,0
 2026-12-29 08:25,TAMIL NADU NEWS,Cyberbullies target Coimbatore techie murder victim with severe online abuse,71.10384615384615,True,text_card,reel_text,17969004105213063,122134469331424069,True,True,23,0,0,0,,26,0
-2026-12-29 09:36,INDIAN CINEMA,Veteran Malayalam film producer Siyad Koker passes away in Kerala,73.31666666666666,True,text_card,reel_text,18146223628760101,122134475277424069,True,True,82,0,0,0,,118,0
-2026-12-29 10:36,INDIA NEWS,Supreme Court delays rights cases while fast-tracking its own authority,84.55714285714285,True,text_card,reel_text,18296586472289270,122134479987424069,True,True,19,0,0,0,,37,0
-2026-12-29 12:05,INDIA NEWS,UP man freezes to death in Kashmir amid record snow,77.50064935064935,True,text_card,reel_text,18141911764636145,122134485315424069,True,True,67,0,0,0,,80,0
-2026-12-29 14:36,INDIA NEWS,No flights at 18 UDAN airports built for Rs 708 crore,76.56438356164384,True,text_card,reel_text,18136230367873234,122134498659424069,True,True,19,0,0,0,,24,0
-2026-12-29 17:06,BREAKING NEWS,Buried under snow for 4 days,94.51474358974359,True,text_card,reel_text,18122961653103919,122134510941424069,True,True,41,0,0,0,,59,0
+2026-12-29 09:36,INDIAN CINEMA,Veteran Malayalam film producer Siyad Koker passes away in Kerala,73.31666666666666,True,text_card,reel_text,18146223628760101,122134475277424069,True,True,84,0,0,0,,119,0
+2026-12-29 10:36,INDIA NEWS,Supreme Court delays rights cases while fast-tracking its own authority,84.55714285714285,True,text_card,reel_text,18296586472289270,122134479987424069,True,True,20,0,0,0,,38,0
+2026-12-29 12:05,INDIA NEWS,UP man freezes to death in Kashmir amid record snow,77.50064935064935,True,text_card,reel_text,18141911764636145,122134485315424069,True,True,72,0,0,0,,85,0
+2026-12-29 14:36,INDIA NEWS,No flights at 18 UDAN airports built for Rs 708 crore,76.56438356164384,True,text_card,reel_text,18136230367873234,122134498659424069,True,True,25,0,0,0,,31,0
+2026-12-29 17:06,BREAKING NEWS,Buried under snow for 4 days,94.51474358974359,True,text_card,reel_text,18122961653103919,122134510941424069,True,True,59,0,0,0,,81,0
