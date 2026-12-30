@@ -1117,7 +1117,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-29 01:16,INDIA NEWS,Police rescue 15 tourists trapped in snow after tree falls,67.44485294117646,True,text_card,reel_text,18143100184645873,122134432083424069,True,True,88,0,0,0,,100,0
 2026-12-29 02:56,INDIAN CINEMA,Stampede kills 21 fans outside concert stadium before show,72.55714285714285,True,text_card,reel_text,17960682828032565,122134443075424069,True,True,76,0,0,0,,91,0
 2026-12-29 03:26,INDIA NEWS,Minister challenges Rahul Gandhi to reveal caste over tribal remark,61.58424657534246,True,text_card,reel_text,18133815994855784,122134445271424069,True,True,25,0,0,0,,30,0
-2026-12-29 04:56,INDIAN CINEMA,Salman Khan gets emotional while greeting fans - WATCH,71.31206896551724,True,text_card,reel_text,18478861186190978,122134453083424069,True,True,530,13,0,0,,707,13
+2026-12-29 04:56,INDIAN CINEMA,Salman Khan gets emotional while greeting fans - WATCH,71.31206896551724,True,text_card,reel_text,18478861186190978,122134453083424069,True,True,531,13,0,0,,708,13
 2026-12-29 06:38,INDIAN CINEMA,Mohanlal's Athimanoharam hits Rs 73 crore worldwide in four days,64.32931034482759,True,text_card,reel_text,17950874055389334,122134459623424069,True,True,95,1,0,0,,118,1
 2026-12-29 07:40,INDIA NEWS,"Jal, jungle, zameen: How tribal rights will be a flashpoint in Parliament today",66.55289855072463,True,text_card,reel_text,18404370469165687,122134466019424069,True,True,21,0,0,0,,27,0
 2026-12-29 08:25,TAMIL NADU NEWS,Cyberbullies target Coimbatore techie murder victim with severe online abuse,71.10384615384615,True,text_card,reel_text,17969004105213063,122134469331424069,True,True,28,0,0,0,,32,0
@@ -1126,17 +1126,17 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-29 12:05,INDIA NEWS,UP man freezes to death in Kashmir amid record snow,77.50064935064935,True,text_card,reel_text,18141911764636145,122134485315424069,True,True,76,0,0,0,,90,0
 2026-12-29 14:36,INDIA NEWS,No flights at 18 UDAN airports built for Rs 708 crore,76.56438356164384,True,text_card,reel_text,18136230367873234,122134498659424069,True,True,56,0,0,0,,68,0
 2026-12-29 17:06,BREAKING NEWS,Buried under snow for 4 days,94.51474358974359,True,text_card,reel_text,18122961653103919,122134510941424069,True,True,88,0,0,0,,114,0
-2026-12-29 22:16,INDIA NEWS,"Parliament passes Rs 3,000 fine for anyone throwing stones at trains",72.56438356164384,True,text_card,reel_text,18128743021943192,122134543593424069,True,True,57,0,0,0,,68,0
-2026-12-29 23:37,INDIA NEWS,4 soldiers confirmed dead in Kashmir avalanche as death toll rises to 16,79.58424657534246,True,text_card,reel_text,17910903366354076,122134550733424069,True,True,71,0,0,0,,77,0
-2026-12-30 01:16,INDIA NEWS,Illegal coal mining continues in Meghalaya despite government claims,66.56554054054054,True,text_card,reel_text,17996215227092773,122134559931424069,True,True,25,0,0,0,,36,0
-2026-12-30 03:36,TAMIL NADU NEWS,IIT Madras alumni pledge record Rs 50 crore at reunion,86.10384615384615,True,text_card,reel_text,18112541609347036,122134571031424069,True,True,61,0,0,0,,76,0
-2026-12-30 04:26,INDIA NEWS,2027-28 Telangana Budget preparation exercise kicks off,59.51604938271605,True,text_card,reel_text,18146773189653567,122134573353424069,True,True,6,0,0,0,,8,0
-2026-12-30 05:46,INDIA NEWS,Lok Sabha passes Bill to upgrade railways amid Opposition’s concerns,66.49451219512196,True,text_card,reel_text,18127497289939731,122134578357424069,True,True,18,0,0,0,,24,0
-2026-12-30 06:46,INDIAN CINEMA,"Kanye West ordered to pay $438,000 over uncleared music sample",58.93030303030303,True,text_card,reel_text,18151513891607733,122134581675424069,True,True,32,0,0,0,,39,0
-2026-12-30 07:56,INDIA NEWS,Army steps in to rescue 25 tourists stranded in Kashmir snow,79.47628205128206,True,text_card,reel_text,18127839475940573,122134587723424069,True,True,33,0,0,0,,38,0
-2026-12-30 08:26,INDIAN CINEMA,'How I can have problems while driving in a Rs 1 crore car',64.67647058823529,True,text_card,reel_text,18121855148519834,122134590945424069,True,True,54,0,0,0,,66,0
-2026-12-30 09:36,BREAKING NEWS,Severe snowfall traps residents in Jammu and Kashmir as rescue operations intensify.,103.51645569620253,True,text_card,reel_text,18110098079531319,122134597911424069,True,True,101,1,0,0,,117,1
-2026-12-30 10:36,INDIA NEWS,"How Supreme Court's pending case count dropped by nearly 11,000 in a week",84.51645569620254,True,text_card,reel_text,18117114038305705,122134604007424069,True,True,66,0,0,0,,83,0
-2026-12-30 12:06,INDIA NEWS,Five people are missing in Himachal avalanche as 326 roads close,82.36395348837209,True,text_card,reel_text,18113369282008564,122134610973424069,True,True,40,0,0,0,,49,0
-2026-12-30 14:36,INDIA NEWS,Video: Avalanche sends massive snow cloud rushing towards Uttarakhand village,88.51645569620253,True,text_card,reel_text,18183506122483687,122134626561424069,True,True,8,0,0,0,,12,0
-2026-12-30 17:07,INDIA NEWS,ISRO plans 14 launches in 2027: Minister Jitendra Singh,84.35965909090909,True,text_card,reel_text,18131764996681241,122134642029424069,True,True,3,0,0,0,,6,0
+2026-12-29 22:16,INDIA NEWS,"Parliament passes Rs 3,000 fine for anyone throwing stones at trains",72.56438356164384,True,text_card,reel_text,18128743021943192,122134543593424069,True,True,58,0,0,0,,70,0
+2026-12-29 23:37,INDIA NEWS,4 soldiers confirmed dead in Kashmir avalanche as death toll rises to 16,79.58424657534246,True,text_card,reel_text,17910903366354076,122134550733424069,True,True,71,0,0,0,,79,0
+2026-12-30 01:16,INDIA NEWS,Illegal coal mining continues in Meghalaya despite government claims,66.56554054054054,True,text_card,reel_text,17996215227092773,122134559931424069,True,True,28,0,0,0,,38,0
+2026-12-30 03:36,TAMIL NADU NEWS,IIT Madras alumni pledge record Rs 50 crore at reunion,86.10384615384615,True,text_card,reel_text,18112541609347036,122134571031424069,True,True,63,0,0,0,,78,0
+2026-12-30 04:26,INDIA NEWS,2027-28 Telangana Budget preparation exercise kicks off,59.51604938271605,True,text_card,reel_text,18146773189653567,122134573353424069,True,True,7,0,0,0,,9,0
+2026-12-30 05:46,INDIA NEWS,Lok Sabha passes Bill to upgrade railways amid Opposition’s concerns,66.49451219512196,True,text_card,reel_text,18127497289939731,122134578357424069,True,True,20,0,0,0,,25,0
+2026-12-30 06:46,INDIAN CINEMA,"Kanye West ordered to pay $438,000 over uncleared music sample",58.93030303030303,True,text_card,reel_text,18151513891607733,122134581675424069,True,True,35,0,0,0,,42,0
+2026-12-30 07:56,INDIA NEWS,Army steps in to rescue 25 tourists stranded in Kashmir snow,79.47628205128206,True,text_card,reel_text,18127839475940573,122134587723424069,True,True,34,0,0,0,,39,0
+2026-12-30 08:26,INDIAN CINEMA,'How I can have problems while driving in a Rs 1 crore car',64.67647058823529,True,text_card,reel_text,18121855148519834,122134590945424069,True,True,54,0,0,0,,67,0
+2026-12-30 09:36,BREAKING NEWS,Severe snowfall traps residents in Jammu and Kashmir as rescue operations intensify.,103.51645569620253,True,text_card,reel_text,18110098079531319,122134597911424069,True,True,103,1,0,0,,119,1
+2026-12-30 10:36,INDIA NEWS,"How Supreme Court's pending case count dropped by nearly 11,000 in a week",84.51645569620254,True,text_card,reel_text,18117114038305705,122134604007424069,True,True,67,0,0,0,,84,0
+2026-12-30 12:06,INDIA NEWS,Five people are missing in Himachal avalanche as 326 roads close,82.36395348837209,True,text_card,reel_text,18113369282008564,122134610973424069,True,True,43,0,0,0,,51,0
+2026-12-30 14:36,INDIA NEWS,Video: Avalanche sends massive snow cloud rushing towards Uttarakhand village,88.51645569620253,True,text_card,reel_text,18183506122483687,122134626561424069,True,True,10,0,0,0,,15,0
+2026-12-30 17:07,INDIA NEWS,ISRO plans 14 launches in 2027: Minister Jitendra Singh,84.35965909090909,True,text_card,reel_text,18131764996681241,122134642029424069,True,True,6,0,0,0,,9,0
