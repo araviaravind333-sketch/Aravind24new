@@ -1079,7 +1079,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-26 05:16,INDIA NEWS,Army jawan stabbed to death following road rage in Bihar,73.12553191489361,True,text_card,reel_text,18025538369956936,122134070895424069,True,True,96,0,0,0,,133,0
 2026-12-26 07:16,INDIAN CINEMA,Balakrishna's new film Dada earns Rs 21 crore on opening day,76.125,True,text_card,reel_text,18461053858124914,122134082007424069,True,True,90,0,0,0,,102,0
 2026-12-26 08:03,INDIA NEWS,Kashmir avalanche kills three people including a six-year-old,67.22962962962963,True,text_card,reel_text,17901709803614628,122134085439424069,True,True,62,0,0,4,,75,4
-2026-12-26 08:06,INDIAN CINEMA,Mohanlal gives himself real goosebumps on set without using CGI,55.34318181818182,True,text_card,reel_text,18109403441020510,122134085967424069,True,True,115,0,0,0,,141,0
+2026-12-26 08:06,INDIAN CINEMA,Mohanlal gives himself real goosebumps on set without using CGI,55.34318181818182,True,text_card,reel_text,18109403441020510,122134085967424069,True,True,116,0,0,0,,143,0
 2026-12-26 08:46,INDIA NEWS,Four tourists die as massive boulder crushes cab in Jammu Kashmir,74.22962962962963,True,text_card,reel_text,18101376668405100,122134089771424069,True,True,106,0,0,0,,130,0
 2026-12-26 09:56,INDIAN CINEMA,Shah Rukh Khan fight scene during Durga Puja sparks online debate,87.25454545454545,True,text_card,reel_text,18024472997977730,122134096389424069,True,True,106,0,0,0,,154,0
 2026-12-26 14:16,INDIA NEWS,Eight workers die in Meghalaya rat-hole coal mine explosion,82.24361702127659,True,text_card,reel_text,18421391464092400,122134119843424069,True,True,62,0,0,0,,76,0
@@ -1140,17 +1140,17 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-30 12:06,INDIA NEWS,Five people are missing in Himachal avalanche as 326 roads close,82.36395348837209,True,text_card,reel_text,18113369282008564,122134610973424069,True,True,58,0,0,0,,67,0
 2026-12-30 14:36,INDIA NEWS,Video: Avalanche sends massive snow cloud rushing towards Uttarakhand village,88.51645569620253,True,text_card,reel_text,18183506122483687,122134626561424069,True,True,22,0,0,0,,28,0
 2026-12-30 17:07,INDIA NEWS,ISRO plans 14 launches in 2027: Minister Jitendra Singh,84.35965909090909,True,text_card,reel_text,18131764996681241,122134642029424069,True,True,9,0,0,0,,14,0
-2026-12-30 22:24,INDIA NEWS,Congress demands review of Supreme Court ruling on forest dwellers,82.3561797752809,True,text_card,reel_text,17937157662163300,122134680717424069,True,True,25,0,0,0,,32,0
-2026-12-30 22:26,INDIA NEWS,Congress demands Supreme Court review of ruling restricting forest dwellers' rights.,82.3561797752809,True,text_card,reel_text,18584631691075396,122134681077424069,True,True,30,0,0,0,,39,0
-2026-12-31 01:16,INDIAN CINEMA,"Actor Huma Qureshi rents out her Mumbai flat for ₹72,000 monthly.",70.92272727272727,True,text_card,reel_text,18126448568066324,122134695507424069,True,True,107,0,0,0,,142,0
+2026-12-30 22:24,INDIA NEWS,Congress demands review of Supreme Court ruling on forest dwellers,82.3561797752809,True,text_card,reel_text,17937157662163300,122134680717424069,True,True,27,0,0,0,,33,0
+2026-12-30 22:26,INDIA NEWS,Congress demands Supreme Court review of ruling restricting forest dwellers' rights.,82.3561797752809,True,text_card,reel_text,18584631691075396,122134681077424069,True,True,31,0,0,0,,39,0
+2026-12-31 01:16,INDIAN CINEMA,"Actor Huma Qureshi rents out her Mumbai flat for ₹72,000 monthly.",70.92272727272727,True,text_card,reel_text,18126448568066324,122134695507424069,True,True,108,0,0,0,,143,0
 2026-12-31 03:36,INDIA NEWS,"After PM Modi's call, UP BJP asks leaders to remove car hooters",66.51604938271605,True,text_card,reel_text,18137979478704885,122134707759424069,True,True,99,0,0,0,,148,0
 2026-12-31 05:36,INDIAN CINEMA,RJ Balaji hesitates to direct Suriya's landmark 50th film,77.67647058823529,True,text_card,reel_text,18486775801143343,122134718193424069,True,True,104,0,0,0,,140,0
-2026-12-31 06:36,INDIA NEWS,Cold wave conditions grip New Delhi for first time this winter,83.39176470588235,True,text_card,reel_text,18159622093496541,122134722195424069,True,True,9,0,0,0,,11,0
-2026-12-31 06:46,INDIAN CINEMA,Irandu Vaanam crosses Rs 70 crore worldwide in just six days,64.50857142857143,True,text_card,reel_text,18459753031125310,122134727313424069,True,True,185,2,0,0,,249,2
-2026-12-31 07:56,BREAKING NEWS,'King' Box Office Collection Day 7 (LIVE),97.52714285714285,True,text_card,reel_text,18492025180116054,122134733151424069,True,True,19,0,0,0,,26,0
-2026-12-31 08:46,INDIA NEWS,Mystery fire in hospital cellar triggers panic among patients,61.285164835164835,True,text_card,reel_text,18056459219817966,122134736487424069,True,True,24,0,0,0,,27,0
+2026-12-31 06:36,INDIA NEWS,Cold wave conditions grip New Delhi for first time this winter,83.39176470588235,True,text_card,reel_text,18159622093496541,122134722195424069,True,True,13,0,0,0,,14,0
+2026-12-31 06:46,INDIAN CINEMA,Irandu Vaanam crosses Rs 70 crore worldwide in just six days,64.50857142857143,True,text_card,reel_text,18459753031125310,122134727313424069,True,True,187,2,0,0,,254,2
+2026-12-31 07:56,BREAKING NEWS,'King' Box Office Collection Day 7 (LIVE),97.52714285714285,True,text_card,reel_text,18492025180116054,122134733151424069,True,True,21,0,0,0,,27,0
+2026-12-31 08:46,INDIA NEWS,Mystery fire in hospital cellar triggers panic among patients,61.285164835164835,True,text_card,reel_text,18056459219817966,122134736487424069,True,True,29,0,0,0,,32,0
 2026-12-31 09:46,TAMIL NADU NEWS,Madurai Central Prison riots expose TVK-led government’s administrative failure: Nainar Nagenthran,71.02333333333334,True,text_card,reel_text,18046943684644249,122134741107424069,True,True,66,0,0,0,,87,0
-2026-12-31 10:46,INDIAN CINEMA,Actor Deepak Tijori announces second marriage with yoga instructor Mandeep Kaur,68.38783783783784,True,text_card,reel_text,18385822783242684,122134747569424069,True,True,102,1,0,0,,141,1
-2026-12-31 12:06,TAMIL NADU NEWS,Tamil Nadu announces 12-month loan freeze for drought-hit farmers,76.85625,True,text_card,reel_text,18022650704996787,122134754451424069,True,True,16,0,0,0,,19,0
-2026-12-31 14:46,BREAKING NEWS,Jammu & Kashmir Avalanche LIVE Updates,91.26467391304348,True,text_card,reel_text,17963247012334925,122134769115424069,True,True,26,0,0,0,,28,0
-2026-12-31 17:26,BREAKING NEWS,Atlee and Allu Arjun sci-fi movie Raaka gets delayed to 2028.,91.31447368421053,True,text_card,reel_text,18124777619086317,122134782927424069,True,True,18,0,0,0,,21,0
+2026-12-31 10:46,INDIAN CINEMA,Actor Deepak Tijori announces second marriage with yoga instructor Mandeep Kaur,68.38783783783784,True,text_card,reel_text,18385822783242684,122134747569424069,True,True,105,1,0,0,,150,1
+2026-12-31 12:06,TAMIL NADU NEWS,Tamil Nadu announces 12-month loan freeze for drought-hit farmers,76.85625,True,text_card,reel_text,18022650704996787,122134754451424069,True,True,20,0,0,0,,23,0
+2026-12-31 14:46,BREAKING NEWS,Jammu & Kashmir Avalanche LIVE Updates,91.26467391304348,True,text_card,reel_text,17963247012334925,122134769115424069,True,True,29,0,0,0,,35,0
+2026-12-31 17:26,BREAKING NEWS,Atlee and Allu Arjun sci-fi movie Raaka gets delayed to 2028.,91.31447368421053,True,text_card,reel_text,18124777619086317,122134782927424069,True,True,24,0,0,0,,23,0
