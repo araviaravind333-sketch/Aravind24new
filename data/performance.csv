@@ -1113,7 +1113,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-28 14:33,INDIA NEWS,Telangana reclaims ₹1.8 lakh crore land from encroachments in massive drive,59.5,True,text_card,reel_text,17942952465126601,122134370877424069,True,True,70,0,0,0,,86,0
 2026-12-28 17:06,INDIA NEWS,Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory burden,66.50753424657535,True,text_card,reel_text,18179372566454480,122134385055424069,True,True,42,0,0,0,,54,0
 2026-12-28 22:07,BREAKING NEWS,Us military strikes Havana port as Lok Sabha debates tribal rights,96.56438356164384,True,text_card,reel_text,18424925368094375,122134416753424069,True,True,63,0,0,0,,72,0
-2026-12-28 23:30,INDIA NEWS,Festive celebrations and holiday travellers gather across India as 2026 ends,72.56438356164384,True,text_card,reel_text,18007780227009857,122134423935424069,True,True,35,0,0,0,,43,0
+2026-12-28 23:30,INDIA NEWS,Festive celebrations and holiday travellers gather across India as 2026 ends,72.56438356164384,True,text_card,reel_text,18007780227009857,122134423935424069,True,True,35,0,0,0,,46,0
 2026-12-29 01:16,INDIA NEWS,Police rescue 15 tourists trapped in snow after tree falls,67.44485294117646,True,text_card,reel_text,18143100184645873,122134432083424069,True,True,88,0,0,0,,100,0
 2026-12-29 02:56,INDIAN CINEMA,Stampede kills 21 fans outside concert stadium before show,72.55714285714285,True,text_card,reel_text,17960682828032565,122134443075424069,True,True,76,0,0,0,,91,0
 2026-12-29 03:26,INDIA NEWS,Minister challenges Rahul Gandhi to reveal caste over tribal remark,61.58424657534246,True,text_card,reel_text,18133815994855784,122134445271424069,True,True,25,0,0,0,,30,0
@@ -1140,17 +1140,17 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-30 12:06,INDIA NEWS,Five people are missing in Himachal avalanche as 326 roads close,82.36395348837209,True,text_card,reel_text,18113369282008564,122134610973424069,True,True,58,0,0,0,,67,0
 2026-12-30 14:36,INDIA NEWS,Video: Avalanche sends massive snow cloud rushing towards Uttarakhand village,88.51645569620253,True,text_card,reel_text,18183506122483687,122134626561424069,True,True,22,0,0,0,,28,0
 2026-12-30 17:07,INDIA NEWS,ISRO plans 14 launches in 2027: Minister Jitendra Singh,84.35965909090909,True,text_card,reel_text,18131764996681241,122134642029424069,True,True,9,0,0,0,,14,0
-2026-12-30 22:24,INDIA NEWS,Congress demands review of Supreme Court ruling on forest dwellers,82.3561797752809,True,text_card,reel_text,17937157662163300,122134680717424069,True,True,22,0,0,0,,28,0
-2026-12-30 22:26,INDIA NEWS,Congress demands Supreme Court review of ruling restricting forest dwellers' rights.,82.3561797752809,True,text_card,reel_text,18584631691075396,122134681077424069,True,True,28,0,0,0,,36,0
-2026-12-31 01:16,INDIAN CINEMA,"Actor Huma Qureshi rents out her Mumbai flat for ₹72,000 monthly.",70.92272727272727,True,text_card,reel_text,18126448568066324,122134695507424069,True,True,106,0,0,0,,142,0
+2026-12-30 22:24,INDIA NEWS,Congress demands review of Supreme Court ruling on forest dwellers,82.3561797752809,True,text_card,reel_text,17937157662163300,122134680717424069,True,True,24,0,0,0,,30,0
+2026-12-30 22:26,INDIA NEWS,Congress demands Supreme Court review of ruling restricting forest dwellers' rights.,82.3561797752809,True,text_card,reel_text,18584631691075396,122134681077424069,True,True,30,0,0,0,,38,0
+2026-12-31 01:16,INDIAN CINEMA,"Actor Huma Qureshi rents out her Mumbai flat for ₹72,000 monthly.",70.92272727272727,True,text_card,reel_text,18126448568066324,122134695507424069,True,True,107,0,0,0,,142,0
 2026-12-31 03:36,INDIA NEWS,"After PM Modi's call, UP BJP asks leaders to remove car hooters",66.51604938271605,True,text_card,reel_text,18137979478704885,122134707759424069,True,True,99,0,0,0,,148,0
 2026-12-31 05:36,INDIAN CINEMA,RJ Balaji hesitates to direct Suriya's landmark 50th film,77.67647058823529,True,text_card,reel_text,18486775801143343,122134718193424069,True,True,104,0,0,0,,140,0
-2026-12-31 06:36,INDIA NEWS,Cold wave conditions grip New Delhi for first time this winter,83.39176470588235,True,text_card,reel_text,18159622093496541,122134722195424069,True,True,7,0,0,0,,8,0
-2026-12-31 06:46,INDIAN CINEMA,Irandu Vaanam crosses Rs 70 crore worldwide in just six days,64.50857142857143,True,text_card,reel_text,18459753031125310,122134727313424069,True,True,172,2,0,0,,232,2
-2026-12-31 07:56,BREAKING NEWS,'King' Box Office Collection Day 7 (LIVE),97.52714285714285,True,text_card,reel_text,18492025180116054,122134733151424069,True,True,18,0,0,0,,23,0
-2026-12-31 08:46,INDIA NEWS,Mystery fire in hospital cellar triggers panic among patients,61.285164835164835,True,text_card,reel_text,18056459219817966,122134736487424069,True,True,23,0,0,0,,25,0
-2026-12-31 09:46,TAMIL NADU NEWS,Madurai Central Prison riots expose TVK-led government’s administrative failure: Nainar Nagenthran,71.02333333333334,True,text_card,reel_text,18046943684644249,122134741107424069,True,True,58,0,0,0,,78,0
-2026-12-31 10:46,INDIAN CINEMA,Actor Deepak Tijori announces second marriage with yoga instructor Mandeep Kaur,68.38783783783784,True,text_card,reel_text,18385822783242684,122134747569424069,True,True,79,0,0,0,,111,0
-2026-12-31 12:06,TAMIL NADU NEWS,Tamil Nadu announces 12-month loan freeze for drought-hit farmers,76.85625,True,text_card,reel_text,18022650704996787,122134754451424069,True,True,9,0,0,0,,10,0
-2026-12-31 14:46,BREAKING NEWS,Jammu & Kashmir Avalanche LIVE Updates,91.26467391304348,True,text_card,reel_text,17963247012334925,122134769115424069,True,True,2,0,0,0,,2,0
-2026-12-31 17:26,BREAKING NEWS,Atlee and Allu Arjun sci-fi movie Raaka gets delayed to 2028.,91.31447368421053,True,text_card,reel_text,18124777619086317,122134782927424069,True,True,,,,,,,
+2026-12-31 06:36,INDIA NEWS,Cold wave conditions grip New Delhi for first time this winter,83.39176470588235,True,text_card,reel_text,18159622093496541,122134722195424069,True,True,8,0,0,0,,9,0
+2026-12-31 06:46,INDIAN CINEMA,Irandu Vaanam crosses Rs 70 crore worldwide in just six days,64.50857142857143,True,text_card,reel_text,18459753031125310,122134727313424069,True,True,181,2,0,0,,248,2
+2026-12-31 07:56,BREAKING NEWS,'King' Box Office Collection Day 7 (LIVE),97.52714285714285,True,text_card,reel_text,18492025180116054,122134733151424069,True,True,19,0,0,0,,25,0
+2026-12-31 08:46,INDIA NEWS,Mystery fire in hospital cellar triggers panic among patients,61.285164835164835,True,text_card,reel_text,18056459219817966,122134736487424069,True,True,24,0,0,0,,26,0
+2026-12-31 09:46,TAMIL NADU NEWS,Madurai Central Prison riots expose TVK-led government’s administrative failure: Nainar Nagenthran,71.02333333333334,True,text_card,reel_text,18046943684644249,122134741107424069,True,True,66,0,0,0,,87,0
+2026-12-31 10:46,INDIAN CINEMA,Actor Deepak Tijori announces second marriage with yoga instructor Mandeep Kaur,68.38783783783784,True,text_card,reel_text,18385822783242684,122134747569424069,True,True,88,0,0,0,,119,0
+2026-12-31 12:06,TAMIL NADU NEWS,Tamil Nadu announces 12-month loan freeze for drought-hit farmers,76.85625,True,text_card,reel_text,18022650704996787,122134754451424069,True,True,12,0,0,0,,15,0
+2026-12-31 14:46,BREAKING NEWS,Jammu & Kashmir Avalanche LIVE Updates,91.26467391304348,True,text_card,reel_text,17963247012334925,122134769115424069,True,True,20,0,0,0,,23,0
+2026-12-31 17:26,BREAKING NEWS,Atlee and Allu Arjun sci-fi movie Raaka gets delayed to 2028.,91.31447368421053,True,text_card,reel_text,18124777619086317,122134782927424069,True,True,0,0,0,0,,1,0
