@@ -1095,12 +1095,12 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-27 08:06,TAMIL NADU NEWS,Tamil Nadu sanctions Rs 10 crore fund for deep-tech startups.,59.24090909090909,True,text_card,reel_text,18119307320143276,122134215555424069,True,True,31,1,0,0,,38,1
 2026-12-27 09:16,INDIA NEWS,Rs 25 lakh for SRK's head,72.45263157894738,True,text_card,reel_text,18125442577999182,122134220445424069,True,True,118,0,0,0,,172,0
 2026-12-27 10:16,INDIA NEWS,Jailed MP Amritpal Singh Gets Parole To Attend Parliament For The First Time,66.45263157894738,True,text_card,reel_text,18652426510026206,122134224729424069,True,True,102,0,0,0,,131,0
-2026-12-27 11:27,INDIA NEWS,"Four died, one injured in Belagavi road accident on NH-48",67.4311475409836,True,text_card,reel_text,18108724478392562,122134232655424069,True,True,120,0,0,0,,171,0
+2026-12-27 11:27,INDIA NEWS,"Four died, one injured in Belagavi road accident on NH-48",67.4311475409836,True,text_card,reel_text,18108724478392562,122134232655424069,True,True,121,0,0,0,,176,0
 2026-12-27 14:26,INDIA NEWS,Wrong-side driving jumps 129% as Hyderabad police record 87 lakh cases,59.41484375,True,text_card,reel_text,18185197519452069,122134246575424069,True,True,92,0,0,0,,106,0
 2026-12-27 17:06,INDIA NEWS,Lok Sabha to discuss dignity and inclusive development of tribals under Rule 193,72.48846153846154,True,text_card,reel_text,18001341465050629,122134260225424069,True,True,24,0,0,0,,27,0
 2026-12-27 22:06,INDIA NEWS,Congress petitions Chief Justice over Madras High Court judge reservation remarks,66.49621212121212,True,text_card,reel_text,18364215691175354,122134292499424069,True,True,75,0,0,0,,90,0
 2026-12-27 23:26,BREAKING NEWS,RTI activist shot dead in Delhi over fight against illegal buildings,91.49621212121212,True,text_card,reel_text,18105311951423169,122134301013424069,True,True,117,0,0,0,,144,0
-2026-12-28 00:46,INDIA NEWS,Sabarimala board chief collapses and dies following review meeting,73.47014925373134,True,text_card,reel_text,18364364269218491,122134308009424069,True,True,108,0,0,0,,182,0
+2026-12-28 00:46,INDIA NEWS,Sabarimala board chief collapses and dies following review meeting,73.47014925373134,True,text_card,reel_text,18364364269218491,122134308009424069,True,True,109,0,0,0,,182,0
 2026-12-28 02:56,INDIAN CINEMA,Superstar Salman Khan started his career earning just 75 rupees,87.23333333333333,True,text_card,reel_text,18086684414369321,122134317867424069,True,True,98,0,0,0,,119,0
 2026-12-28 03:26,BREAKING NEWS,Marvel tops US box office with massive 118 million dollar opening,97.55714285714285,True,text_card,reel_text,17917373187598010,122134319205424069,True,True,97,0,0,0,,122,0
 2026-12-28 04:37,INDIA NEWS,Nine pilgrims die in tragic crash returning from Tirupati,79.4311475409836,True,text_card,reel_text,18135218686951090,122134325277424069,True,True,106,0,0,0,,147,0
@@ -1112,7 +1112,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-28 11:56,INDIA NEWS,"Police kill truck driver in custody, sparking massive protests in Bengal",83.44485294117646,True,text_card,reel_text,18105924857451660,122134357593424069,True,True,92,0,0,0,,125,0
 2026-12-28 14:33,INDIA NEWS,Telangana reclaims ₹1.8 lakh crore land from encroachments in massive drive,59.5,True,text_card,reel_text,17942952465126601,122134370877424069,True,True,70,0,0,0,,86,0
 2026-12-28 17:06,INDIA NEWS,Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory burden,66.50753424657535,True,text_card,reel_text,18179372566454480,122134385055424069,True,True,42,0,0,0,,54,0
-2026-12-28 22:07,BREAKING NEWS,Us military strikes Havana port as Lok Sabha debates tribal rights,96.56438356164384,True,text_card,reel_text,18424925368094375,122134416753424069,True,True,63,0,0,0,,72,0
+2026-12-28 22:07,BREAKING NEWS,Us military strikes Havana port as Lok Sabha debates tribal rights,96.56438356164384,True,text_card,reel_text,18424925368094375,122134416753424069,True,True,64,0,0,0,,74,0
 2026-12-28 23:30,INDIA NEWS,Festive celebrations and holiday travellers gather across India as 2026 ends,72.56438356164384,True,text_card,reel_text,18007780227009857,122134423935424069,True,True,36,0,0,0,,46,0
 2026-12-29 01:16,INDIA NEWS,Police rescue 15 tourists trapped in snow after tree falls,67.44485294117646,True,text_card,reel_text,18143100184645873,122134432083424069,True,True,88,0,0,0,,101,0
 2026-12-29 02:56,INDIAN CINEMA,Stampede kills 21 fans outside concert stadium before show,72.55714285714285,True,text_card,reel_text,17960682828032565,122134443075424069,True,True,76,0,0,0,,91,0
@@ -1124,7 +1124,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-29 09:36,INDIAN CINEMA,Veteran Malayalam film producer Siyad Koker passes away in Kerala,73.31666666666666,True,text_card,reel_text,18146223628760101,122134475277424069,True,True,100,0,0,0,,136,0
 2026-12-29 10:36,INDIA NEWS,Supreme Court delays rights cases while fast-tracking its own authority,84.55714285714285,True,text_card,reel_text,18296586472289270,122134479987424069,True,True,25,0,0,0,,44,0
 2026-12-29 12:05,INDIA NEWS,UP man freezes to death in Kashmir amid record snow,77.50064935064935,True,text_card,reel_text,18141911764636145,122134485315424069,True,True,76,0,0,0,,90,0
-2026-12-29 14:36,INDIA NEWS,No flights at 18 UDAN airports built for Rs 708 crore,76.56438356164384,True,text_card,reel_text,18136230367873234,122134498659424069,True,True,56,0,0,0,,68,0
+2026-12-29 14:36,INDIA NEWS,No flights at 18 UDAN airports built for Rs 708 crore,76.56438356164384,True,text_card,reel_text,18136230367873234,122134498659424069,True,True,57,0,0,0,,70,0
 2026-12-29 17:06,BREAKING NEWS,Buried under snow for 4 days,94.51474358974359,True,text_card,reel_text,18122961653103919,122134510941424069,True,True,88,0,0,0,,114,0
 2026-12-29 22:16,INDIA NEWS,"Parliament passes Rs 3,000 fine for anyone throwing stones at trains",72.56438356164384,True,text_card,reel_text,18128743021943192,122134543593424069,True,True,60,0,0,0,,71,0
 2026-12-29 23:37,INDIA NEWS,4 soldiers confirmed dead in Kashmir avalanche as death toll rises to 16,79.58424657534246,True,text_card,reel_text,17910903366354076,122134550733424069,True,True,74,0,0,0,,84,0
@@ -1132,7 +1132,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-30 03:36,TAMIL NADU NEWS,IIT Madras alumni pledge record Rs 50 crore at reunion,86.10384615384615,True,text_card,reel_text,18112541609347036,122134571031424069,True,True,72,0,0,0,,91,0
 2026-12-30 04:26,INDIA NEWS,2027-28 Telangana Budget preparation exercise kicks off,59.51604938271605,True,text_card,reel_text,18146773189653567,122134573353424069,True,True,7,0,0,0,,9,0
 2026-12-30 05:46,INDIA NEWS,Lok Sabha passes Bill to upgrade railways amid Opposition’s concerns,66.49451219512196,True,text_card,reel_text,18127497289939731,122134578357424069,True,True,31,0,0,0,,41,0
-2026-12-30 06:46,INDIAN CINEMA,"Kanye West ordered to pay $438,000 over uncleared music sample",58.93030303030303,True,text_card,reel_text,18151513891607733,122134581675424069,True,True,45,0,0,0,,53,0
+2026-12-30 06:46,INDIAN CINEMA,"Kanye West ordered to pay $438,000 over uncleared music sample",58.93030303030303,True,text_card,reel_text,18151513891607733,122134581675424069,True,True,46,0,0,0,,54,0
 2026-12-30 07:56,INDIA NEWS,Army steps in to rescue 25 tourists stranded in Kashmir snow,79.47628205128206,True,text_card,reel_text,18127839475940573,122134587723424069,True,True,39,0,0,0,,50,0
 2026-12-30 08:26,INDIAN CINEMA,'How I can have problems while driving in a Rs 1 crore car',64.67647058823529,True,text_card,reel_text,18121855148519834,122134590945424069,True,True,57,0,0,0,,71,0
 2026-12-30 09:36,BREAKING NEWS,Severe snowfall traps residents in Jammu and Kashmir as rescue operations intensify.,103.51645569620253,True,text_card,reel_text,18110098079531319,122134597911424069,True,True,104,1,0,0,,120,1
@@ -1144,29 +1144,29 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-30 22:26,INDIA NEWS,Congress demands Supreme Court review of ruling restricting forest dwellers' rights.,82.3561797752809,True,text_card,reel_text,18584631691075396,122134681077424069,True,True,31,0,0,0,,39,0
 2026-12-31 01:16,INDIAN CINEMA,"Actor Huma Qureshi rents out her Mumbai flat for ₹72,000 monthly.",70.92272727272727,True,text_card,reel_text,18126448568066324,122134695507424069,True,True,110,0,0,0,,145,0
 2026-12-31 03:36,INDIA NEWS,"After PM Modi's call, UP BJP asks leaders to remove car hooters",66.51604938271605,True,text_card,reel_text,18137979478704885,122134707759424069,True,True,100,0,0,0,,149,0
-2026-12-31 05:36,INDIAN CINEMA,RJ Balaji hesitates to direct Suriya's landmark 50th film,77.67647058823529,True,text_card,reel_text,18486775801143343,122134718193424069,True,True,105,0,0,0,,141,0
+2026-12-31 05:36,INDIAN CINEMA,RJ Balaji hesitates to direct Suriya's landmark 50th film,77.67647058823529,True,text_card,reel_text,18486775801143343,122134718193424069,True,True,106,0,0,0,,142,0
 2026-12-31 06:36,INDIA NEWS,Cold wave conditions grip New Delhi for first time this winter,83.39176470588235,True,text_card,reel_text,18159622093496541,122134722195424069,True,True,26,0,0,0,,26,0
 2026-12-31 06:46,INDIAN CINEMA,Irandu Vaanam crosses Rs 70 crore worldwide in just six days,64.50857142857143,True,text_card,reel_text,18459753031125310,122134727313424069,True,True,201,2,0,0,,273,2
-2026-12-31 07:56,BREAKING NEWS,'King' Box Office Collection Day 7 (LIVE),97.52714285714285,True,text_card,reel_text,18492025180116054,122134733151424069,True,True,28,0,0,0,,33,0
+2026-12-31 07:56,BREAKING NEWS,'King' Box Office Collection Day 7 (LIVE),97.52714285714285,True,text_card,reel_text,18492025180116054,122134733151424069,True,True,28,0,0,0,,34,0
 2026-12-31 08:46,INDIA NEWS,Mystery fire in hospital cellar triggers panic among patients,61.285164835164835,True,text_card,reel_text,18056459219817966,122134736487424069,True,True,48,0,0,0,,51,0
-2026-12-31 09:46,TAMIL NADU NEWS,Madurai Central Prison riots expose TVK-led government’s administrative failure: Nainar Nagenthran,71.02333333333334,True,text_card,reel_text,18046943684644249,122134741107424069,True,True,73,0,0,0,,94,0
+2026-12-31 09:46,TAMIL NADU NEWS,Madurai Central Prison riots expose TVK-led government’s administrative failure: Nainar Nagenthran,71.02333333333334,True,text_card,reel_text,18046943684644249,122134741107424069,True,True,74,0,0,0,,95,0
 2026-12-31 10:46,INDIAN CINEMA,Actor Deepak Tijori announces second marriage with yoga instructor Mandeep Kaur,68.38783783783784,True,text_card,reel_text,18385822783242684,122134747569424069,True,True,116,1,0,0,,159,1
-2026-12-31 12:06,TAMIL NADU NEWS,Tamil Nadu announces 12-month loan freeze for drought-hit farmers,76.85625,True,text_card,reel_text,18022650704996787,122134754451424069,True,True,37,0,0,0,,42,0
+2026-12-31 12:06,TAMIL NADU NEWS,Tamil Nadu announces 12-month loan freeze for drought-hit farmers,76.85625,True,text_card,reel_text,18022650704996787,122134754451424069,True,True,38,0,0,0,,43,0
 2026-12-31 14:46,BREAKING NEWS,Jammu & Kashmir Avalanche LIVE Updates,91.26467391304348,True,text_card,reel_text,17963247012334925,122134769115424069,True,True,53,0,0,0,,73,0
 2026-12-31 17:26,BREAKING NEWS,Atlee and Allu Arjun sci-fi movie Raaka gets delayed to 2028.,91.31447368421053,True,text_card,reel_text,18124777619086317,122134782927424069,True,True,32,0,0,0,,36,0
-2026-12-31 22:33,INDIA NEWS,"Avalanche Threat Looms Over Uttarakhand, Orange Alert In 5 Districts",79.3438888888889,True,text_card,reel_text,18283001839585505,122134819533424069,True,True,60,0,0,0,,65,0
-2026-12-31 22:46,INDIA NEWS,"National security, development complementary pillars of nation-building, says Rajnath Singh",66.28097826086956,True,text_card,reel_text,18127059958973713,122134821393424069,True,True,20,0,0,0,,25,0
-2027-01-01 01:17,INDIA NEWS,"Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson",71.32417582417582,True,text_card,reel_text,18084270377759225,122134833417424069,True,True,57,0,0,0,,67,0
-2027-01-01 03:46,BREAKING NEWS,"High danger avalanche alert in Gulmarg, Gondola services suspended on New Year's Day",91.20315789473685,True,text_card,reel_text,18130826026932202,122134844769424069,True,True,45,0,0,0,,58,0
-2027-01-01 05:40,INDIA NEWS,Cyber incidents in RBI-regulated entities double with major financial losses reported,66.32417582417582,True,text_card,reel_text,18362491960169401,122134854909424069,True,True,24,0,0,0,,30,0
+2026-12-31 22:33,INDIA NEWS,"Avalanche Threat Looms Over Uttarakhand, Orange Alert In 5 Districts",79.3438888888889,True,text_card,reel_text,18283001839585505,122134819533424069,True,True,62,0,0,0,,67,0
+2026-12-31 22:46,INDIA NEWS,"National security, development complementary pillars of nation-building, says Rajnath Singh",66.28097826086956,True,text_card,reel_text,18127059958973713,122134821393424069,True,True,22,0,0,0,,26,0
+2027-01-01 01:17,INDIA NEWS,"Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson",71.32417582417582,True,text_card,reel_text,18084270377759225,122134833417424069,True,True,62,0,0,0,,72,0
+2027-01-01 03:46,BREAKING NEWS,"High danger avalanche alert in Gulmarg, Gondola services suspended on New Year's Day",91.20315789473685,True,text_card,reel_text,18130826026932202,122134844769424069,True,True,53,0,0,0,,66,0
+2027-01-01 05:40,INDIA NEWS,Cyber incidents in RBI-regulated entities double with major financial losses reported,66.32417582417582,True,text_card,reel_text,18362491960169401,122134854909424069,True,True,40,0,0,0,,52,0
 2027-01-01 06:43,INDIAN CINEMA,"KJo drops big hint about three surprise guests, including SRK, on 'KWK9' finale",65.50857142857143,True,text_card,reel_text,18208066477380159,122134860285424069,True,True,108,0,0,0,,131,0
-2027-01-01 07:06,INDIAN CINEMA,Kusha Kapila apologizes after viral joke on event staff triggers outrage,73.54729729729729,True,text_card,reel_text,18081678836619482,122134862865424069,True,True,155,0,0,0,,217,0
+2027-01-01 07:06,INDIAN CINEMA,Kusha Kapila apologizes after viral joke on event staff triggers outrage,73.54729729729729,True,text_card,reel_text,18081678836619482,122134862865424069,True,True,174,0,0,0,,248,0
 2027-01-01 08:06,INDIA NEWS,Bishnoi gang targets Bollywood stars with shootings and death threats,84.21368421052631,True,text_card,reel_text,18129847396948409,122134867773424069,True,True,121,0,0,0,,152,0
-2027-01-01 08:46,INDIA NEWS,Boy Found Alive In Avalanche-Hit J&K Village Days After Deadly Tragedy,76.21368421052631,True,text_card,reel_text,18153123307572105,122134872519424069,True,True,66,0,0,0,,84,0
-2027-01-01 09:56,INDIA NEWS,Major political challenges shape India as nation enters 2027,65.30217391304348,True,text_card,reel_text,18667983853022687,122134879317424069,True,True,6,0,0,0,,7,0
-2027-01-01 10:46,BREAKING NEWS,New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone,94.20103092783505,True,text_card,reel_text,18135616297699908,122134883169424069,True,True,3,0,0,0,,4,0
-2027-01-01 12:06,INDIA NEWS,Tax officers lose arrest powers as President approves new GST laws.,78.19897959183673,True,text_card,reel_text,18143150785731668,122134890375424069,True,True,61,1,0,0,,89,1
-2027-01-01 14:46,INDIAN CINEMA,Ranveer Singh to reunite with Aditya Dhar for an ambitious ensemble film,69.42179487179487,True,text_card,reel_text,18127705480954441,122134904397424069,True,True,58,1,0,0,,74,1
-2027-01-01 17:26,BREAKING NEWS,Avalanche crisis escalates in south Kashmir with ongoing rescue operations,103.15950000000001,True,text_card,reel_text,18351948724287087,122134921101424069,True,True,31,0,0,0,,43,0
-2027-01-01 22:46,INDIAN CINEMA,Sunny Deol movie clears censor board after legal row over doctors,76.31875,True,text_card,reel_text,17939026773424652,122134953825424069,True,True,,,,,,,
-2027-01-01 23:32,INDIA NEWS,Rbi introduces new ₹100 notes with transparent coating to enhance durability and security,84.2530303030303,True,text_card,reel_text,18029959049713241,122134958847424069,True,True,,,,,,,
+2027-01-01 08:46,INDIA NEWS,Boy Found Alive In Avalanche-Hit J&K Village Days After Deadly Tragedy,76.21368421052631,True,text_card,reel_text,18153123307572105,122134872519424069,True,True,71,0,0,0,,90,0
+2027-01-01 09:56,INDIA NEWS,Major political challenges shape India as nation enters 2027,65.30217391304348,True,text_card,reel_text,18667983853022687,122134879317424069,True,True,7,0,0,0,,9,0
+2027-01-01 10:46,BREAKING NEWS,New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone,94.20103092783505,True,text_card,reel_text,18135616297699908,122134883169424069,True,True,3,0,0,0,,7,0
+2027-01-01 12:06,INDIA NEWS,Tax officers lose arrest powers as President approves new GST laws.,78.19897959183673,True,text_card,reel_text,18143150785731668,122134890375424069,True,True,107,1,0,0,,142,1
+2027-01-01 14:46,INDIAN CINEMA,Ranveer Singh to reunite with Aditya Dhar for an ambitious ensemble film,69.42179487179487,True,text_card,reel_text,18127705480954441,122134904397424069,True,True,73,1,0,0,,93,1
+2027-01-01 17:26,BREAKING NEWS,Avalanche crisis escalates in south Kashmir with ongoing rescue operations,103.15950000000001,True,text_card,reel_text,18351948724287087,122134921101424069,True,True,65,0,0,0,,85,0
+2027-01-01 22:46,INDIAN CINEMA,Sunny Deol movie clears censor board after legal row over doctors,76.31875,True,text_card,reel_text,17939026773424652,122134953825424069,True,True,33,0,0,0,,50,0
+2027-01-01 23:32,INDIA NEWS,Rbi introduces new ₹100 notes with transparent coating to enhance durability and security,84.2530303030303,True,text_card,reel_text,18029959049713241,122134958847424069,True,True,0,0,0,0,,1,0
