@@ -496,7 +496,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-10-28 23:07,INDIA NEWS,Bootlegger uses AI to brew toxic liquor that kills ten people,58,True,text_card,reel_text,17953851864322512,122125007349424069,True,True,53,0,0,0,,59,0
 2026-10-29 08:47,BREAKING NEWS,DMK leader denies role in viral audio alleging bribery against minister,92,True,text_card,reel_text,18035390441903614,122125070025424069,True,True,49,0,0,0,,61,0
 2026-10-29 09:46,BREAKING NEWS,Congress defeats BJP in Nagpur home turf during Maharashtra council polls,101,True,text_card,reel_text,18132784864838199,122125074801424069,True,True,120,0,0,0,,157,0
-2026-10-29 11:06,INDIA NEWS,Karnataka minister backs deleting 1 crore voters from state electoral rolls,64,True,full_bleed,reel_overlay,17881776168547401,122125085013424069,True,True,126,0,0,0,,152,0
+2026-10-29 11:06,INDIA NEWS,Karnataka minister backs deleting 1 crore voters from state electoral rolls,64,True,full_bleed,reel_overlay,17881776168547401,122125085013424069,True,True,126,0,0,0,,0,0
 2026-10-29 12:06,BREAKING NEWS,"Varun Dhawan regrets boasting about eight hits, admits he jinxed his career.",95,True,text_card,reel_text,18105452177642172,122125090629424069,True,True,195,0,0,0,,248,0
 2026-10-29 13:16,INDIA NEWS,Indian men held captive in Myanmar prompt urgent rescue demand,70,True,text_card,reel_text,18170478433484042,122125098669424069,True,True,98,0,0,0,,117,1
 2026-10-29 13:47,INDIA NEWS,Congress chief demands paper ballots despite recent election defeat,58,True,text_card,reel_text,18119758022055321,122125102947424069,True,True,132,0,0,0,,163,0
@@ -1063,7 +1063,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-25 02:34,INDIAN CINEMA,Hollywood legend Clint Eastwood dies after seven decades in cinema.,85.32333333333334,True,text_card,reel_text,18219885421362980,122133925953424069,True,True,27,0,0,0,,28,0
 2026-12-25 02:46,INDIA NEWS,Police arrest key suspect in major fake receipt quarry scam,57.16195652173913,True,text_card,reel_text,17931486075444529,122133926691424069,True,True,63,0,0,0,,73,0
 2026-12-25 05:16,INDIAN CINEMA,Suspected ganja seized from flat visited by actor Sreenath Bhasi before car crash,75.453125,True,text_card,reel_text,18121330772011622,122133938403424069,True,True,114,0,0,0,,154,0
-2026-12-25 06:57,INDIAN CINEMA,Actor Darshan begins shooting for his new Tamil movie Thedal,76.37352941176471,True,text_card,reel_text,18135980557876534,122133947211424069,True,True,114,0,0,0,,158,3
+2026-12-25 06:57,INDIAN CINEMA,Actor Darshan begins shooting for his new Tamil movie Thedal,76.37352941176471,True,text_card,reel_text,18135980557876534,122133947211424069,True,True,114,0,0,0,,160,3
 2026-12-25 07:06,INDIAN CINEMA,Shah Rukh Khan's King grosses 99 crore rupees on day one,86.125,True,text_card,reel_text,18099584279174811,122133948141424069,True,True,124,1,0,0,,167,1
 2026-12-25 07:26,TAMIL NADU NEWS,Man poisons two leopards to avenge his pet dog's death,73.56,True,text_card,reel_text,18192632071412836,122133950127424069,True,True,65,0,0,0,,84,0
 2026-12-25 07:46,TAMIL NADU NEWS,Leopard preying on local livestock gets trapped in Mettur cage,61.56,True,text_card,reel_text,18117097028614033,122133951687424069,True,True,48,0,0,0,,58,0
@@ -1168,17 +1168,17 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2027-01-01 12:06,INDIA NEWS,Tax officers lose arrest powers as President approves new GST laws.,78.19897959183673,True,text_card,reel_text,18143150785731668,122134890375424069,True,True,118,1,0,0,,155,1
 2027-01-01 14:46,INDIAN CINEMA,Ranveer Singh to reunite with Aditya Dhar for an ambitious ensemble film,69.42179487179487,True,text_card,reel_text,18127705480954441,122134904397424069,True,True,105,1,0,0,,131,1
 2027-01-01 17:26,BREAKING NEWS,Avalanche crisis escalates in south Kashmir with ongoing rescue operations,103.15950000000001,True,text_card,reel_text,18351948724287087,122134921101424069,True,True,81,0,0,0,,106,0
-2027-01-01 22:46,INDIAN CINEMA,Sunny Deol movie clears censor board after legal row over doctors,76.31875,True,text_card,reel_text,17939026773424652,122134953825424069,True,True,82,0,0,0,,108,0
+2027-01-01 22:46,INDIAN CINEMA,Sunny Deol movie clears censor board after legal row over doctors,76.31875,True,text_card,reel_text,17939026773424652,122134953825424069,True,True,84,0,0,0,,109,0
 2027-01-01 23:32,INDIA NEWS,Rbi introduces new ₹100 notes with transparent coating to enhance durability and security,84.2530303030303,True,text_card,reel_text,18029959049713241,122134958847424069,True,True,67,0,0,0,,77,0
-2027-01-02 01:56,INDIA NEWS,Delhi Metro To Run Till 1 am On New Year's Eve,82.28097826086956,True,text_card,reel_text,18500657032115750,122134974459424069,True,True,34,0,0,0,,45,0
-2027-01-02 04:18,INDIA NEWS,Massive avalanches hit Kashmir border as villager raises emergency alert,73.22765957446808,True,text_card,reel_text,17869501200695300,122134986087424069,True,True,32,0,0,0,,40,0
+2027-01-02 01:56,INDIA NEWS,Delhi Metro To Run Till 1 am On New Year's Eve,82.28097826086956,True,text_card,reel_text,18500657032115750,122134974459424069,True,True,36,0,0,0,,47,0
+2027-01-02 04:18,INDIA NEWS,Massive avalanches hit Kashmir border as villager raises emergency alert,73.22765957446808,True,text_card,reel_text,17869501200695300,122134986087424069,True,True,33,0,0,0,,42,0
 2027-01-02 05:56,TAMIL NADU NEWS,Sri Lankan Navy arrests 26 fishermen from Tamil Nadu and Puducherry,66.96875,True,text_card,reel_text,18437638750158993,122134993323424069,True,True,96,0,0,0,,117,0
 2027-01-02 07:26,INDIAN CINEMA,Avengers Doomsday becomes first Hollywood movie hitting Rs 600 crore in India,76.2719512195122,True,text_card,reel_text,17964104760336267,122135000139424069,True,True,102,0,0,0,,124,0
-2027-01-02 08:15,INDIA NEWS,"Trinamool MP defeats BJP rival in Jute Board election, thanks PM Modi",58.246534653465346,True,text_card,reel_text,18063459953661460,122135003409424069,True,True,96,0,0,0,,133,0
-2027-01-02 09:06,INDIA NEWS,Avalanche warning forces Kargil and Drass residents to evacuate homes,61.246534653465346,True,text_card,reel_text,18407163022205622,122135009013424069,True,True,12,0,0,0,,17,0
-2027-01-02 10:06,BREAKING NEWS,Bollywood stars honor late actor Nana Patekar on his birth anniversary,92.15,True,text_card,reel_text,17923316328489720,122135013717424069,True,True,77,0,0,0,,87,0
+2027-01-02 08:15,INDIA NEWS,"Trinamool MP defeats BJP rival in Jute Board election, thanks PM Modi",58.246534653465346,True,text_card,reel_text,18063459953661460,122135003409424069,True,True,97,0,0,0,,133,0
+2027-01-02 09:06,INDIA NEWS,Avalanche warning forces Kargil and Drass residents to evacuate homes,61.246534653465346,True,text_card,reel_text,18407163022205622,122135009013424069,True,True,15,0,0,0,,20,0
+2027-01-02 10:06,BREAKING NEWS,Bollywood stars honor late actor Nana Patekar on his birth anniversary,92.15,True,text_card,reel_text,17923316328489720,122135013717424069,True,True,83,0,0,0,,93,0
 2027-01-02 11:06,INDIA NEWS,Keralam government sparks controversy by marking Ayodhya temple consecration day on State calendar,71.23235294117647,True,text_card,reel_text,18142595380641720,122135021337424069,True,True,98,0,0,0,,135,0
-2027-01-02 11:26,INDIAN CINEMA,SCOOP: Kartik Aaryan-starrer Naagzilla postponed; won’t release on February 12,79.1719512195122,True,text_card,reel_text,18196000303412771,122135022681424069,True,True,103,0,0,0,,126,0
-2027-01-02 12:15,INDIAN CINEMA,Are Salman Khan and Iulia Vantur getting married?,71.28375,True,text_card,reel_text,17940096633143636,122135026119424069,True,True,149,0,0,0,,195,0
-2027-01-02 14:46,INDIAN CINEMA,Delhi Police’s Golmaal 5 twist wins the internet; Rohit reacts,64.14880952380952,True,text_card,reel_text,18089642621338387,122135038083424069,True,True,90,0,0,0,,118,0
-2027-01-02 17:26,BREAKING NEWS,PM Modi Chairs Cabinet Committee On Security Meet On Middle East Conflict,96.26971153846154,True,text_card,reel_text,17919132888570477,122135056245424069,True,True,0,0,0,0,,0,0
+2027-01-02 11:26,INDIAN CINEMA,SCOOP: Kartik Aaryan-starrer Naagzilla postponed; won’t release on February 12,79.1719512195122,True,text_card,reel_text,18196000303412771,122135022681424069,True,True,105,0,0,0,,131,0
+2027-01-02 12:15,INDIAN CINEMA,Are Salman Khan and Iulia Vantur getting married?,71.28375,True,text_card,reel_text,17940096633143636,122135026119424069,True,True,154,0,0,0,,200,0
+2027-01-02 14:46,INDIAN CINEMA,Delhi Police’s Golmaal 5 twist wins the internet; Rohit reacts,64.14880952380952,True,text_card,reel_text,18089642621338387,122135038083424069,True,True,111,0,0,0,,145,0
+2027-01-02 17:26,BREAKING NEWS,PM Modi Chairs Cabinet Committee On Security Meet On Middle East Conflict,96.26971153846154,True,text_card,reel_text,17919132888570477,122135056245424069,True,True,43,0,0,0,,48,0
