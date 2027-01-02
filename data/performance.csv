@@ -542,7 +542,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-11-01 12:06,BREAKING NEWS,Delhi to Agra bullet train cuts travel time to 59 minutes.,92,False,full_bleed,,18485155591115348,122125581363424069,True,True,5,0,0,0,0,,0
 2026-11-01 13:26,BREAKING NEWS,Six Indians stranded near remote Nepal lake await urgent helicopter rescue,99,True,text_card,reel_text,18110190926210193,122125589901424069,True,True,104,0,0,0,,122,1
 2026-11-01 14:46,INDIA NEWS,Telangana CM compares PM Modi to Ravana in sharp political attack,71,False,full_bleed,,17876978778584718,122125598133424069,True,True,7,0,0,0,0,,0
-2026-11-01 17:26,INDIAN CINEMA,Leaked videos reveal actor Nani plays chef and outlaw,74,True,text_card,reel_text,18116449784329380,122125614705424069,True,True,702,4,0,0,,1115,5
+2026-11-01 17:26,INDIAN CINEMA,Leaked videos reveal actor Nani plays chef and outlaw,74,True,text_card,reel_text,18116449784329380,122125614705424069,True,True,703,4,0,0,,1116,5
 2026-11-01 18:26,INDIA NEWS,Mamata Banerjee slams central exercise as special relief for the BJP,68,True,text_card,reel_text,17918631369464596,122125622475424069,True,True,68,0,0,0,,84,0
 2026-11-01 20:06,INDIA NEWS,Andhra civic polls spark 275 cases as Jagan demands repoll over clashes,76,True,text_card,reel_text,18132190736306383,122125633389424069,True,True,23,0,0,0,,36,0
 2026-11-01 20:26,INDIAN CINEMA,Ramayana pre-sales cross Rs 36 crore but lag behind Yash's Toxic.,85,True,text_card,reel_text,18218987716353619,122125636533424069,True,True,123,0,0,0,,150,0
@@ -1074,7 +1074,7 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2026-12-25 23:26,INDIA NEWS,Congress releases first list of 51 candidates for Punjab Assembly polls,74.24361702127659,True,text_card,reel_text,18396584563229685,122134046937424069,True,True,42,0,0,0,,59,0
 2026-12-26 00:07,INDIA NEWS,Congress beats BJP in Rajasthan local polls by winning 22 seats,74.20833333333334,True,text_card,reel_text,18143421145654985,122134050339424069,True,True,73,0,0,0,,96,0
 2026-12-26 00:46,INDIA NEWS,Four burn to death as fleeing bus drags car into transformer,59.208333333333336,True,text_card,reel_text,18088058528441680,122134053141424069,True,True,63,0,0,0,,77,0
-2026-12-26 02:36,INDIA NEWS,Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virupaksha temple,67.16195652173913,True,text_card,reel_text,18145657279617147,122134061115424069,True,True,123,0,0,0,,167,0
+2026-12-26 02:36,INDIA NEWS,Karnataka: Portion of 500-year-old heritage structure collapses at Hampi’s Virupaksha temple,67.16195652173913,True,text_card,reel_text,18145657279617147,122134061115424069,True,True,123,0,0,0,,168,0
 2026-12-26 03:37,INDIA NEWS,Mother and two children die in house fire; police file dowry case,79.17934782608695,True,text_card,reel_text,18021318845749513,122134064415424069,True,True,67,0,0,0,,89,0
 2026-12-26 05:16,INDIA NEWS,Army jawan stabbed to death following road rage in Bihar,73.12553191489361,True,text_card,reel_text,18025538369956936,122134070895424069,True,True,96,0,0,0,,133,0
 2026-12-26 07:16,INDIAN CINEMA,Balakrishna's new film Dada earns Rs 21 crore on opening day,76.125,True,text_card,reel_text,18461053858124914,122134082007424069,True,True,90,0,0,0,,102,0
@@ -1168,16 +1168,16 @@ timestamp_ist,category,headline,score,is_reel,template,reel_template,ig_id,fb_id
 2027-01-01 12:06,INDIA NEWS,Tax officers lose arrest powers as President approves new GST laws.,78.19897959183673,True,text_card,reel_text,18143150785731668,122134890375424069,True,True,118,1,0,0,,155,1
 2027-01-01 14:46,INDIAN CINEMA,Ranveer Singh to reunite with Aditya Dhar for an ambitious ensemble film,69.42179487179487,True,text_card,reel_text,18127705480954441,122134904397424069,True,True,105,1,0,0,,131,1
 2027-01-01 17:26,BREAKING NEWS,Avalanche crisis escalates in south Kashmir with ongoing rescue operations,103.15950000000001,True,text_card,reel_text,18351948724287087,122134921101424069,True,True,80,0,0,0,,105,0
-2027-01-01 22:46,INDIAN CINEMA,Sunny Deol movie clears censor board after legal row over doctors,76.31875,True,text_card,reel_text,17939026773424652,122134953825424069,True,True,78,0,0,0,,102,0
+2027-01-01 22:46,INDIAN CINEMA,Sunny Deol movie clears censor board after legal row over doctors,76.31875,True,text_card,reel_text,17939026773424652,122134953825424069,True,True,80,0,0,0,,106,0
 2027-01-01 23:32,INDIA NEWS,Rbi introduces new ₹100 notes with transparent coating to enhance durability and security,84.2530303030303,True,text_card,reel_text,18029959049713241,122134958847424069,True,True,66,0,0,0,,75,0
-2027-01-02 01:56,INDIA NEWS,Delhi Metro To Run Till 1 am On New Year's Eve,82.28097826086956,True,text_card,reel_text,18500657032115750,122134974459424069,True,True,23,0,0,0,,32,0
-2027-01-02 04:18,INDIA NEWS,Massive avalanches hit Kashmir border as villager raises emergency alert,73.22765957446808,True,text_card,reel_text,17869501200695300,122134986087424069,True,True,25,0,0,0,,30,0
-2027-01-02 05:56,TAMIL NADU NEWS,Sri Lankan Navy arrests 26 fishermen from Tamil Nadu and Puducherry,66.96875,True,text_card,reel_text,18437638750158993,122134993323424069,True,True,89,0,0,0,,109,0
-2027-01-02 07:26,INDIAN CINEMA,Avengers Doomsday becomes first Hollywood movie hitting Rs 600 crore in India,76.2719512195122,True,text_card,reel_text,17964104760336267,122135000139424069,True,True,80,0,0,0,,98,0
-2027-01-02 08:15,INDIA NEWS,"Trinamool MP defeats BJP rival in Jute Board election, thanks PM Modi",58.246534653465346,True,text_card,reel_text,18063459953661460,122135003409424069,True,True,75,0,0,0,,106,0
-2027-01-02 09:06,INDIA NEWS,Avalanche warning forces Kargil and Drass residents to evacuate homes,61.246534653465346,True,text_card,reel_text,18407163022205622,122135009013424069,True,True,9,0,0,0,,11,0
-2027-01-02 10:06,BREAKING NEWS,Bollywood stars honor late actor Nana Patekar on his birth anniversary,92.15,True,text_card,reel_text,17923316328489720,122135013717424069,True,True,35,0,0,0,,41,0
-2027-01-02 11:06,INDIA NEWS,Keralam government sparks controversy by marking Ayodhya temple consecration day on State calendar,71.23235294117647,True,text_card,reel_text,18142595380641720,122135021337424069,True,True,77,0,0,0,,104,0
-2027-01-02 11:26,INDIAN CINEMA,SCOOP: Kartik Aaryan-starrer Naagzilla postponed; won’t release on February 12,79.1719512195122,True,text_card,reel_text,18196000303412771,122135022681424069,True,True,53,0,0,0,,66,0
-2027-01-02 12:15,INDIAN CINEMA,Are Salman Khan and Iulia Vantur getting married?,71.28375,True,text_card,reel_text,17940096633143636,122135026119424069,True,True,140,0,0,0,,176,0
-2027-01-02 14:46,INDIAN CINEMA,Delhi Police’s Golmaal 5 twist wins the internet; Rohit reacts,64.14880952380952,True,text_card,reel_text,18089642621338387,122135038083424069,True,True,,,,,,,
+2027-01-02 01:56,INDIA NEWS,Delhi Metro To Run Till 1 am On New Year's Eve,82.28097826086956,True,text_card,reel_text,18500657032115750,122134974459424069,True,True,25,0,0,0,,34,0
+2027-01-02 04:18,INDIA NEWS,Massive avalanches hit Kashmir border as villager raises emergency alert,73.22765957446808,True,text_card,reel_text,17869501200695300,122134986087424069,True,True,30,0,0,0,,36,0
+2027-01-02 05:56,TAMIL NADU NEWS,Sri Lankan Navy arrests 26 fishermen from Tamil Nadu and Puducherry,66.96875,True,text_card,reel_text,18437638750158993,122134993323424069,True,True,96,0,0,0,,117,0
+2027-01-02 07:26,INDIAN CINEMA,Avengers Doomsday becomes first Hollywood movie hitting Rs 600 crore in India,76.2719512195122,True,text_card,reel_text,17964104760336267,122135000139424069,True,True,101,0,0,0,,122,0
+2027-01-02 08:15,INDIA NEWS,"Trinamool MP defeats BJP rival in Jute Board election, thanks PM Modi",58.246534653465346,True,text_card,reel_text,18063459953661460,122135003409424069,True,True,82,0,0,0,,114,0
+2027-01-02 09:06,INDIA NEWS,Avalanche warning forces Kargil and Drass residents to evacuate homes,61.246534653465346,True,text_card,reel_text,18407163022205622,122135009013424069,True,True,11,0,0,0,,14,0
+2027-01-02 10:06,BREAKING NEWS,Bollywood stars honor late actor Nana Patekar on his birth anniversary,92.15,True,text_card,reel_text,17923316328489720,122135013717424069,True,True,51,0,0,0,,61,0
+2027-01-02 11:06,INDIA NEWS,Keralam government sparks controversy by marking Ayodhya temple consecration day on State calendar,71.23235294117647,True,text_card,reel_text,18142595380641720,122135021337424069,True,True,98,0,0,0,,134,0
+2027-01-02 11:26,INDIAN CINEMA,SCOOP: Kartik Aaryan-starrer Naagzilla postponed; won’t release on February 12,79.1719512195122,True,text_card,reel_text,18196000303412771,122135022681424069,True,True,82,0,0,0,,103,0
+2027-01-02 12:15,INDIAN CINEMA,Are Salman Khan and Iulia Vantur getting married?,71.28375,True,text_card,reel_text,17940096633143636,122135026119424069,True,True,144,0,0,0,,183,0
+2027-01-02 14:46,INDIAN CINEMA,Delhi Police’s Golmaal 5 twist wins the internet; Rohit reacts,64.14880952380952,True,text_card,reel_text,18089642621338387,122135038083424069,True,True,14,0,0,0,,28,0
